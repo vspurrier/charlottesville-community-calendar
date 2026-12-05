@@ -1,0 +1,3250 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+CALSCALE:GREGORIAN
+PRODID:-//Charlottesville Community Calendar//EN
+X-WR-CALNAME:Albemarle County
+BEGIN:VEVENT
+UID:17beef75-f20f-4186-84aa-b99f81c6f83e@charlottesville-community-calendar
+DTSTAMP:20261205T161446Z
+LAST-MODIFIED:20261205T161446Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20270117
+STATUS:CONFIRMED
+SUMMARY:The Anthropocene Era: A People-Centered Planet
+LOCATION:The PVCC Gallery is located on the third floor of the V. Earl Dick
+ inson Building. | Albemarle County
+CATEGORIES:Exhibition
+URL:https://www.pvcc.edu/fine-arts-and-performance/gallery/2026_student_art
+ _exhibition
+END:VEVENT
+BEGIN:VEVENT
+UID:ef3e860d-194c-4bc6-9ff4-e31ddb6845b4@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+STATUS:CONFIRMED
+SUMMARY:Chill Out Corner
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts\, Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=211876691
+END:VEVENT
+BEGIN:VEVENT
+UID:89063d26-2518-4c08-aeec-2ffb16ba4b34@charlottesville-community-calendar
+DTSTAMP:20261205T200236Z
+LAST-MODIFIED:20261205T200236Z
+SEQUENCE:0
+DTSTART:20261205T123000Z
+DTEND:20261205T143000Z
+STATUS:CONFIRMED
+SUMMARY:First Saturday Bird Walk
+LOCATION:Ivy Creek Natural Area and Historic River View Farm | Albemarle Co
+ unty
+CATEGORIES:Uncategorized
+URL:https://ivycreekfoundation.org/calendar/event/368/2026/12/05/
+END:VEVENT
+BEGIN:VEVENT
+UID:da5792cd-d6a6-43b6-b49c-b626315e3526@charlottesville-community-calendar
+DTSTAMP:20261205T200236Z
+LAST-MODIFIED:20261205T200236Z
+SEQUENCE:0
+DTSTART:20261205T123000Z
+DTEND:20261205T143000Z
+STATUS:CONFIRMED
+SUMMARY:Young Birder’s Club
+LOCATION:Ivy Creek Natural Area parking lot | Albemarle County
+CATEGORIES:Uncategorized
+URL:https://ivycreekfoundation.org/calendar/event/223/2026/12/05/
+END:VEVENT
+BEGIN:VEVENT
+UID:146e1745-6cff-44fc-b32a-63817a0967e2@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261205T140000Z
+DTEND:20261205T170000Z
+STATUS:CONFIRMED
+SUMMARY:Anne's 5K CaniCross
+LOCATION:Walnut Creek Park | Albemarle County
+CATEGORIES:Active Recreation & Wellness
+URL:https://www.visitcharlottesville.org/events/annes-5k-canicross/
+END:VEVENT
+BEGIN:VEVENT
+UID:4432b225-f42c-4c3b-bc7d-bea28f91ffe1@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261205T150000Z
+DTEND:20261205T190000Z
+STATUS:CONFIRMED
+SUMMARY:Annual Holiday Craft Fair
+LOCATION:Scottsville Library | Albemarle County
+CATEGORIES:Arts & Crafts
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=211326742
+END:VEVENT
+BEGIN:VEVENT
+UID:77727054-0330-47d4-ad2b-6b01aa32f2c4@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261205T150000Z
+DTEND:20261205T220000Z
+STATUS:CONFIRMED
+SUMMARY:Collection and Translation: Thomas Jefferson in Southern France
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-collectio
+ n-and-translation-thomas-jefferson-southern-france
+END:VEVENT
+BEGIN:VEVENT
+UID:279f3f04-f5fd-4286-aabb-296c20b772d8@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261205T150000Z
+DTEND:20261205T220000Z
+STATUS:CONFIRMED
+SUMMARY:Georges Adéagbo and the Legacies of Independence
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-georges-a
+ deagbo-and-legacies-independence
+END:VEVENT
+BEGIN:VEVENT
+UID:faf3d5b5-7a4b-494a-9c33-efae160ed9c9@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261205T150000Z
+DTEND:20261205T173000Z
+STATUS:CONFIRMED
+SUMMARY:Holidays at Monticello: Wreath Workshops
+LOCATION:Thomas Jefferson's Monticello | Albemarle County
+CATEGORIES:Family Fun
+URL:https://www.visitcharlottesville.org/events/holidays-at-monticello-wrea
+ th-workshops/
+END:VEVENT
+BEGIN:VEVENT
+UID:b5487ffc-02de-461e-9a3e-a77fab5f3973@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261205T150000Z
+DTEND:20261205T220000Z
+STATUS:CONFIRMED
+SUMMARY:Independent Ideas\, with a focus on Narcissa Chisholm Owen
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-independe
+ nt-reflections-focus-narcissa-chisholm-owen
+END:VEVENT
+BEGIN:VEVENT
+UID:207fede5-5acd-410a-8ba4-4b28533d5542@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261205T150000Z
+DTEND:20261205T220000Z
+STATUS:CONFIRMED
+SUMMARY:Sky Hopinka: Mnemonics of Shape and Reason
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-sky-hopin
+ ka-mnemonics-shape-and-reason
+END:VEVENT
+BEGIN:VEVENT
+UID:b018612e-598b-4ba3-a59d-510b5ba5b221@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261205T150000Z
+DTEND:20261205T220000Z
+STATUS:CONFIRMED
+SUMMARY:What Was Built\, What Was Born: Labor\, Land\, & the Body in 20th-C
+ entury American Art
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-what-was-
+ built-what-was-born-labor-land-body-20th-century-american-art
+END:VEVENT
+BEGIN:VEVENT
+UID:6d8531a2-00a4-4ad8-b426-3d889c3a8621@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261205T173000Z
+DTEND:20261205T203000Z
+STATUS:CONFIRMED
+SUMMARY:Holiday Carols with Brian Franke
+LOCATION:Eastwood Farm and Winery | Albemarle County
+CATEGORIES:Holiday - Winter Season
+URL:https://www.visitcharlottesville.org/events/holiday-carols-with-brian-f
+ ranke/
+END:VEVENT
+BEGIN:VEVENT
+UID:f4ffea0d-1647-4770-a699-503f8b14145f@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261205T180000Z
+DTEND:20261205T210000Z
+STATUS:CONFIRMED
+SUMMARY:Santa at the Cidery
+LOCATION:Trump Cidery | Albemarle County
+CATEGORIES:Family Fun
+URL:https://www.visitcharlottesville.org/events/santa-at-the-cidery/
+END:VEVENT
+BEGIN:VEVENT
+UID:42a1ad63-7e37-48a1-8f15-c603ea50891d@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261205T190000Z
+DTEND:20261205T210000Z
+STATUS:CONFIRMED
+SUMMARY:Aspiring Author Workshop
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Workshops\, Writing
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=210756093
+END:VEVENT
+BEGIN:VEVENT
+UID:4ac7593d-28ce-46ee-b5a7-0232b1e297e8@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261205T193000Z
+DTEND:20261205T213000Z
+STATUS:CONFIRMED
+SUMMARY:Live music in the orchard: Zuzu's Hot 5
+LOCATION:Albemarle CiderWorks | Albemarle County
+CATEGORIES:Farms\, Orchards & Gardens
+URL:https://www.visitcharlottesville.org/events/live-music-in-the-orchard-z
+ uzus-hot-5-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:a73bb7b9-330e-4160-8fea-635f8a12c11a@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261205T220000Z
+DTEND:20261206T010000Z
+STATUS:CONFIRMED
+SUMMARY:Eastwood After Dark: Pamela Ryder & Mighty Fine Company
+LOCATION:Eastwood Farm and Winery | Albemarle County
+CATEGORIES:Live Music & Concerts
+URL:https://www.visitcharlottesville.org/events/eastwood-after-dark-pamela-
+ ryder-mighty-fine-company/
+END:VEVENT
+BEGIN:VEVENT
+UID:51ea9493-cb8a-4df1-aef8-382402e40f95@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261206T150000Z
+DTEND:20261206T220000Z
+STATUS:CONFIRMED
+SUMMARY:Collection and Translation: Thomas Jefferson in Southern France
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-collectio
+ n-and-translation-thomas-jefferson-southern-france
+END:VEVENT
+BEGIN:VEVENT
+UID:cbe8818b-4ad9-4c6b-9d62-9eac6da3ae4f@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261206T150000Z
+DTEND:20261206T220000Z
+STATUS:CONFIRMED
+SUMMARY:Georges Adéagbo and the Legacies of Independence
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-georges-a
+ deagbo-and-legacies-independence
+END:VEVENT
+BEGIN:VEVENT
+UID:24ea21af-e533-4ce5-86b1-0452788ad255@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261206T150000Z
+DTEND:20261206T173000Z
+STATUS:CONFIRMED
+SUMMARY:Holidays at Monticello: Wreath Workshops
+LOCATION:Thomas Jefferson's Monticello | Albemarle County
+CATEGORIES:Family Fun
+URL:https://www.visitcharlottesville.org/events/holidays-at-monticello-wrea
+ th-workshops/
+END:VEVENT
+BEGIN:VEVENT
+UID:c6b55481-7541-4716-8720-5c1a2cec6651@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261206T150000Z
+DTEND:20261206T220000Z
+STATUS:CONFIRMED
+SUMMARY:Independent Ideas\, with a focus on Narcissa Chisholm Owen
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-independe
+ nt-reflections-focus-narcissa-chisholm-owen
+END:VEVENT
+BEGIN:VEVENT
+UID:b14a9eaf-b85a-461d-bdf4-c733942ddc2d@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261206T150000Z
+DTEND:20261206T220000Z
+STATUS:CONFIRMED
+SUMMARY:Sky Hopinka: Mnemonics of Shape and Reason
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-sky-hopin
+ ka-mnemonics-shape-and-reason
+END:VEVENT
+BEGIN:VEVENT
+UID:13927761-e6fb-4485-924c-98fcfbe06d44@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261206T150000Z
+DTEND:20261206T220000Z
+STATUS:CONFIRMED
+SUMMARY:What Was Built\, What Was Born: Labor\, Land\, & the Body in 20th-C
+ entury American Art
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-what-was-
+ built-what-was-born-labor-land-body-20th-century-american-art
+END:VEVENT
+BEGIN:VEVENT
+UID:ca8a6dac-ae12-43dd-b950-323f6247be91@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261206T160000Z
+DTEND:20261206T210000Z
+STATUS:CONFIRMED
+SUMMARY:Albemarle Estate Housewarming Tours
+LOCATION:Trump Winery | Albemarle County
+CATEGORIES:Guided Tours
+URL:https://shop.trumpwinery.com/product/2026-albemarle-estate-housewarming
+ -tour?_gl=1%2Apefwen%2A_gcl_au%2Amty2mdgzntaumtc5nduwnzmxmw..%2A_ga%2Amjax
+ odk0odi3oc4xnzk0nta3mzez%2A_ga_t7kk98t6re%2Acze3otuwmzizmdkkbzckzzekdde3ot
+ uwndaznzkkajuwjgwwjggw
+END:VEVENT
+BEGIN:VEVENT
+UID:62a3026a-bc6f-414d-9bd0-82d10699a2f0@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261206T160000Z
+DTEND:20261206T210000Z
+STATUS:CONFIRMED
+SUMMARY:Holiday Market at Trump Winery
+LOCATION:Trump Winery Grand Cru Ballroom | Albemarle County
+CATEGORIES:Farmers & Artisans Markets
+URL:https://www.visitcharlottesville.org/events/holiday-market-at-trump-win
+ ery/
+END:VEVENT
+BEGIN:VEVENT
+UID:64274e14-cafb-45fe-9ec8-a3a5da6ad2c0@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261206T163000Z
+DTEND:20261206T200000Z
+STATUS:CONFIRMED
+SUMMARY:Grapevine Wreath Making Workshop
+LOCATION:Trump Winery Sparkling Ballroom | Albemarle County
+CATEGORIES:Farmers & Artisans Markets
+URL:https://www.trumpwinery.com/calendar/event/wreath-making-workshop/
+END:VEVENT
+BEGIN:VEVENT
+UID:0f267d3a-e34b-474c-b4a8-93d1f550c104@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261206T170000Z
+DTEND:20261206T220000Z
+STATUS:CONFIRMED
+SUMMARY:Holiday Market at The Wool Factory
+LOCATION:The Wool Factory | Albemarle County
+CATEGORIES:Holiday - Winter Season
+URL:https://www.visitcharlottesville.org/events/holiday-market-at-the-wool-
+ factory/
+END:VEVENT
+BEGIN:VEVENT
+UID:0ee66406-8b13-4d38-86a8-a23d60c909a8@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261206T180000Z
+DTEND:20261206T210000Z
+STATUS:CONFIRMED
+SUMMARY:Santa Sundays at Eastwood | Free Santa Visits
+LOCATION:Eastwood Farm and Winery | Albemarle County
+CATEGORIES:Family Fun
+URL:https://www.visitcharlottesville.org/events/santa-sundays-at-eastwood-f
+ ree-santa-visits/
+END:VEVENT
+BEGIN:VEVENT
+UID:8f4fb0ea-d5b7-4248-bcab-7bc9e77e0646@charlottesville-community-calendar
+DTSTAMP:20261205T161446Z
+LAST-MODIFIED:20261205T161446Z
+SEQUENCE:0
+DTSTART:20261206T200000Z
+STATUS:CONFIRMED
+SUMMARY:A Christmas Carol
+LOCATION:Main Stage Theatre\, V. Earl Dickinson Building | Albemarle County
+CATEGORIES:Fine Arts
+URL:https://www.pvcc.edu/fine-arts-and-performance/show/christmas-carol-0
+END:VEVENT
+BEGIN:VEVENT
+UID:da73e1d2-3fa6-4690-949b-e2d9a4ea4949@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261206T230000Z
+DTEND:20261207T010000Z
+STATUS:CONFIRMED
+SUMMARY:Bent Theatre Improv at Decipher Brewing
+LOCATION:Decipher Brewing | Albemarle County
+CATEGORIES:Craft Beverages
+URL:https://www.visitcharlottesville.org/events/bent-theatre-improv-at-deci
+ pher-brewing-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:e3a6f6a1-6305-4fa5-afd9-2c217e30ebe1@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+STATUS:CONFIRMED
+SUMMARY:Chill Out Corner
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts\, Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=211876693
+END:VEVENT
+BEGIN:VEVENT
+UID:cb0ccefa-3402-4a4f-b3da-a5dc39f7266a@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261207T180000Z
+DTEND:20261207T200000Z
+STATUS:CONFIRMED
+SUMMARY:Knitting and Quilting Group
+LOCATION:Scottsville Library | Albemarle County
+CATEGORIES:Arts & Crafts
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=203840759
+END:VEVENT
+BEGIN:VEVENT
+UID:1c95bd6b-585a-41a9-87b8-72b9e897e8fd@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261207T220000Z
+DTEND:20261207T233000Z
+STATUS:CANCELLED
+SUMMARY:CANCELLED - Basic Sewing
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts\, Workshops
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=193605563
+END:VEVENT
+BEGIN:VEVENT
+UID:d16b1ced-28f9-4935-a419-b12a9f40a620@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261207T220000Z
+DTEND:20261207T233000Z
+STATUS:CONFIRMED
+SUMMARY:Listening Within: What Your Dreams Have to Say
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Authors & Speakers\, Workshops
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214084312
+END:VEVENT
+BEGIN:VEVENT
+UID:8d9aa2f3-f615-4f94-b1ce-5ba2fb11c4a1@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261207T233000Z
+DTEND:20261208T003000Z
+STATUS:CONFIRMED
+SUMMARY:Pre-Teen Advisory Board
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=206640819
+END:VEVENT
+BEGIN:VEVENT
+UID:cc864e4f-1f83-448a-aa08-1c3541f8ac63@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261208T000000Z
+DTEND:20261208T013000Z
+STATUS:CONFIRMED
+SUMMARY:Crozet Library Monday Night Book Group.
+LOCATION:An In-person & Virtual\, Crozet Library | Albemarle County
+CATEGORIES:Book Clubs
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=205448768
+END:VEVENT
+BEGIN:VEVENT
+UID:af1da80d-4ed5-41c7-ad46-f015d2eb9a82@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+STATUS:CONFIRMED
+SUMMARY:Chill Out Corner
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts\, Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=211876694
+END:VEVENT
+BEGIN:VEVENT
+UID:18f38548-da51-40e5-a1de-30632dbab33e@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261208T140000Z
+DTEND:20261208T210000Z
+STATUS:CONFIRMED
+SUMMARY:Free Tuesday Nature Journal Day
+LOCATION:Montfair Resort Farm | Albemarle County
+CATEGORIES:Active Recreation & Wellness
+URL:https://www.visitcharlottesville.org/events/free-tuesday-nature-journal
+ -day/
+END:VEVENT
+BEGIN:VEVENT
+UID:1db31629-059f-4a1e-b3d4-2ca6154cae75@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261208T150000Z
+DTEND:20261208T220000Z
+STATUS:CONFIRMED
+SUMMARY:Collection and Translation: Thomas Jefferson in Southern France
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-collectio
+ n-and-translation-thomas-jefferson-southern-france
+END:VEVENT
+BEGIN:VEVENT
+UID:3abf9901-6d3b-41c3-8b16-705f47f81188@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261208T150000Z
+DTEND:20261208T220000Z
+STATUS:CONFIRMED
+SUMMARY:Georges Adéagbo and the Legacies of Independence
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-georges-a
+ deagbo-and-legacies-independence
+END:VEVENT
+BEGIN:VEVENT
+UID:7ac6e3c9-6cb6-44b4-96d5-f180b7bf0f91@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261208T150000Z
+DTEND:20261208T220000Z
+STATUS:CONFIRMED
+SUMMARY:Independent Ideas\, with a focus on Narcissa Chisholm Owen
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-independe
+ nt-reflections-focus-narcissa-chisholm-owen
+END:VEVENT
+BEGIN:VEVENT
+UID:5cca8862-1129-41ab-919c-3c1d0b0ac344@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261208T150000Z
+DTEND:20261208T220000Z
+STATUS:CONFIRMED
+SUMMARY:Sky Hopinka: Mnemonics of Shape and Reason
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-sky-hopin
+ ka-mnemonics-shape-and-reason
+END:VEVENT
+BEGIN:VEVENT
+UID:15a95e94-be26-48b5-8940-d2d3f7c94db3@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261208T150000Z
+DTEND:20261208T220000Z
+STATUS:CONFIRMED
+SUMMARY:What Was Built\, What Was Born: Labor\, Land\, & the Body in 20th-C
+ entury American Art
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-what-was-
+ built-what-was-born-labor-land-body-20th-century-american-art
+END:VEVENT
+BEGIN:VEVENT
+UID:ee61487c-2171-4554-bf3a-8a7cde776bea@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261208T153000Z
+DTEND:20261208T163000Z
+STATUS:CONFIRMED
+SUMMARY:English Conversation Circle
+LOCATION:An In-person & Virtual\, Northside Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=204275939
+END:VEVENT
+BEGIN:VEVENT
+UID:fb0d9e7e-bb4b-4e73-bb65-ff141570252f@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261208T153000Z
+DTEND:20261208T173000Z
+STATUS:CONFIRMED
+SUMMARY:Stitches
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts\, Workshops
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=194922122
+END:VEVENT
+BEGIN:VEVENT
+UID:cbcf9e32-5041-4450-a9b2-322dca7f76b1@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261208T210000Z
+DTEND:20261208T220000Z
+STATUS:CONFIRMED
+SUMMARY:Paws to Read with Piper
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=205756302
+END:VEVENT
+BEGIN:VEVENT
+UID:d07b0ff9-b1be-480d-9ef0-ec8e52fa6150@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261208T230000Z
+DTEND:20261209T003000Z
+STATUS:CONFIRMED
+SUMMARY:Pursuits of Knowledge: Dr. Richard Bell on “The American Revoluti
+ on and the Fate of the World”
+LOCATION:Thomas Jefferson's Monticello | Albemarle County
+CATEGORIES:History & Heritage
+URL:https://www.visitcharlottesville.org/events/pursuits-of-knowledge-dr-ri
+ chard-bell-on-the-american-revolution-and-the-fate-of-the-world/
+END:VEVENT
+BEGIN:VEVENT
+UID:65b0bf00-e0f0-41c5-b9fe-ad442c99389a@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261208T233000Z
+DTEND:20261209T003000Z
+STATUS:CONFIRMED
+SUMMARY:Teen Advisory Board
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=194753349
+END:VEVENT
+BEGIN:VEVENT
+UID:d6d65c43-c542-4360-926c-d0e6ae723947@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+STATUS:CONFIRMED
+SUMMARY:Chill Out Corner
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts\, Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=211876695
+END:VEVENT
+BEGIN:VEVENT
+UID:9378e7c5-45ff-49bc-923c-6be37e2095d9@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261209T140000Z
+DTEND:20261209T210000Z
+STATUS:CONFIRMED
+SUMMARY:Free Fishing Wednesdays at Montfair
+LOCATION:Montfair Resort Farm | Albemarle County
+CATEGORIES:Active Recreation & Wellness
+URL:https://montfairresortfarm.com/event/free-fishing-wednesdays-at-montfai
+ r
+END:VEVENT
+BEGIN:VEVENT
+UID:64c6d79a-afe3-45c4-9cbc-54c863dfec0f@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261209T150000Z
+DTEND:20261209T220000Z
+STATUS:CONFIRMED
+SUMMARY:Collection and Translation: Thomas Jefferson in Southern France
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-collectio
+ n-and-translation-thomas-jefferson-southern-france
+END:VEVENT
+BEGIN:VEVENT
+UID:eadb964c-b364-4c9e-ac08-ca48b57dd70d@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261209T150000Z
+DTEND:20261209T220000Z
+STATUS:CONFIRMED
+SUMMARY:Georges Adéagbo and the Legacies of Independence
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-georges-a
+ deagbo-and-legacies-independence
+END:VEVENT
+BEGIN:VEVENT
+UID:cbe7d2d0-901d-4d73-9db5-ef4568a81e1b@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261209T150000Z
+DTEND:20261209T220000Z
+STATUS:CONFIRMED
+SUMMARY:Independent Ideas\, with a focus on Narcissa Chisholm Owen
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-independe
+ nt-reflections-focus-narcissa-chisholm-owen
+END:VEVENT
+BEGIN:VEVENT
+UID:cefc7193-459c-4dc9-8633-dcf0a3d95fcf@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261209T150000Z
+DTEND:20261209T220000Z
+STATUS:CONFIRMED
+SUMMARY:Sky Hopinka: Mnemonics of Shape and Reason
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-sky-hopin
+ ka-mnemonics-shape-and-reason
+END:VEVENT
+BEGIN:VEVENT
+UID:9369039e-3458-4e72-b034-4173b8d62e42@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261209T150000Z
+DTEND:20261209T220000Z
+STATUS:CONFIRMED
+SUMMARY:What Was Built\, What Was Born: Labor\, Land\, & the Body in 20th-C
+ entury American Art
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-what-was-
+ built-what-was-born-labor-land-body-20th-century-american-art
+END:VEVENT
+BEGIN:VEVENT
+UID:353100df-f3ec-494f-9822-31d43291c477@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261209T151500Z
+DTEND:20261209T154500Z
+STATUS:CONFIRMED
+SUMMARY:Winter Family Storytime
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Early Literacy
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=212900589
+END:VEVENT
+BEGIN:VEVENT
+UID:66067e99-b25b-48f4-9a18-3490ddd2870c@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261209T180000Z
+DTEND:20261209T193000Z
+STATUS:CONFIRMED
+SUMMARY:Book Talk
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Book Clubs
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=204579292
+END:VEVENT
+BEGIN:VEVENT
+UID:af65db19-bdae-4eb1-9a32-9c86340a61f2@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+STATUS:CONFIRMED
+SUMMARY:Chill Out Corner
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts\, Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=211876696
+END:VEVENT
+BEGIN:VEVENT
+UID:b8bb3b16-f442-4972-8389-eb688afd5106@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261210T150000Z
+DTEND:20261210T220000Z
+STATUS:CONFIRMED
+SUMMARY:Collection and Translation: Thomas Jefferson in Southern France
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-collectio
+ n-and-translation-thomas-jefferson-southern-france
+END:VEVENT
+BEGIN:VEVENT
+UID:57016eb6-0332-44d1-bd31-2d1dea6c033e@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261210T150000Z
+DTEND:20261210T220000Z
+STATUS:CONFIRMED
+SUMMARY:Georges Adéagbo and the Legacies of Independence
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-georges-a
+ deagbo-and-legacies-independence
+END:VEVENT
+BEGIN:VEVENT
+UID:50706bfc-7375-4c47-b671-79e227db630c@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261210T150000Z
+DTEND:20261210T220000Z
+STATUS:CONFIRMED
+SUMMARY:Independent Ideas\, with a focus on Narcissa Chisholm Owen
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-independe
+ nt-reflections-focus-narcissa-chisholm-owen
+END:VEVENT
+BEGIN:VEVENT
+UID:5ed49622-13f0-4ee7-a2c6-0b3ff4e3d9e6@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261210T150000Z
+DTEND:20261210T153000Z
+STATUS:CONFIRMED
+SUMMARY:Preschool Family Storytime
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Early Literacy
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=212413828
+END:VEVENT
+BEGIN:VEVENT
+UID:b2227d0f-4c07-4625-8ea3-e2aaed8c6932@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261210T150000Z
+DTEND:20261210T220000Z
+STATUS:CONFIRMED
+SUMMARY:Sky Hopinka: Mnemonics of Shape and Reason
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-sky-hopin
+ ka-mnemonics-shape-and-reason
+END:VEVENT
+BEGIN:VEVENT
+UID:842c9a1b-f572-479d-91d2-a00ccee2597a@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261210T150000Z
+DTEND:20261210T220000Z
+STATUS:CONFIRMED
+SUMMARY:What Was Built\, What Was Born: Labor\, Land\, & the Body in 20th-C
+ entury American Art
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-what-was-
+ built-what-was-born-labor-land-body-20th-century-american-art
+END:VEVENT
+BEGIN:VEVENT
+UID:36bdf485-0a8f-4852-bb4b-b3dcbec2bfbe@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261210T151500Z
+DTEND:20261210T154500Z
+STATUS:CONFIRMED
+SUMMARY:Winter Family Storytime
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Early Literacy
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=212900596
+END:VEVENT
+BEGIN:VEVENT
+UID:684f3c30-3178-4a4a-bbed-558ab80f5d17@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261210T161500Z
+DTEND:20261210T163500Z
+STATUS:CONFIRMED
+SUMMARY:Babies & Books
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Early Literacy
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=212493588
+END:VEVENT
+BEGIN:VEVENT
+UID:86624598-2647-4a25-9a25-6e5f7b56cb32@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261210T183000Z
+DTEND:20261210T193000Z
+STATUS:CONFIRMED
+SUMMARY:Emily Dickinson's 196th Birthday Celebration
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Authors & Speakers
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214086923
+END:VEVENT
+BEGIN:VEVENT
+UID:3c1fa4c8-b769-498e-8f53-a709cc29c505@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261210T220000Z
+DTEND:20261211T010000Z
+STATUS:CONFIRMED
+SUMMARY:Thursday Evening Holiday Series
+LOCATION:Carter Mountain Orchard | Albemarle County
+CATEGORIES:Farms\, Orchards & Gardens
+URL:https://chilesfamilyorchards.com/calendar/thursday-evening-holiday-seri
+ es-2025/?occurrence=2025-12-04
+END:VEVENT
+BEGIN:VEVENT
+UID:9574f2d3-b94c-4ea5-82cd-d9e104941087@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261210T230000Z
+DTEND:20261211T010000Z
+STATUS:CONFIRMED
+SUMMARY:Craft Extravaganza
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=212488828
+END:VEVENT
+BEGIN:VEVENT
+UID:a3e03ecc-c2ba-4362-99b0-336ec92223ce@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261210T230000Z
+DTEND:20261211T010000Z
+STATUS:CONFIRMED
+SUMMARY:Music Bingo: Holiday Edition at Eastwood
+LOCATION:Eastwood Farm and Winery | Albemarle County
+CATEGORIES:Family Fun
+URL:https://www.visitcharlottesville.org/events/music-bingo-holiday-edition
+ -at-eastwood/
+END:VEVENT
+BEGIN:VEVENT
+UID:5128ebca-3baa-475a-8812-9668f005c65c@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+STATUS:CONFIRMED
+SUMMARY:Chill Out Corner
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts\, Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=211876697
+END:VEVENT
+BEGIN:VEVENT
+UID:f7e47fb1-cda0-498e-ad84-2b1aa3564747@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261211T150000Z
+DTEND:20261211T220000Z
+STATUS:CONFIRMED
+SUMMARY:Collection and Translation: Thomas Jefferson in Southern France
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-collectio
+ n-and-translation-thomas-jefferson-southern-france
+END:VEVENT
+BEGIN:VEVENT
+UID:af361718-fb81-41ce-9446-74ac1a742c3d@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261211T150000Z
+DTEND:20261211T220000Z
+STATUS:CONFIRMED
+SUMMARY:Georges Adéagbo and the Legacies of Independence
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-georges-a
+ deagbo-and-legacies-independence
+END:VEVENT
+BEGIN:VEVENT
+UID:01386fc4-bf95-4455-96fe-005dc3d35134@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261211T150000Z
+DTEND:20261211T220000Z
+STATUS:CONFIRMED
+SUMMARY:Independent Ideas\, with a focus on Narcissa Chisholm Owen
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-independe
+ nt-reflections-focus-narcissa-chisholm-owen
+END:VEVENT
+BEGIN:VEVENT
+UID:9cc8108d-faaf-4cee-98d3-5b8b5006fc84@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261211T150000Z
+DTEND:20261211T220000Z
+STATUS:CONFIRMED
+SUMMARY:Sky Hopinka: Mnemonics of Shape and Reason
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-sky-hopin
+ ka-mnemonics-shape-and-reason
+END:VEVENT
+BEGIN:VEVENT
+UID:dcf87284-4e61-432d-a9a9-04137971b283@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261211T150000Z
+DTEND:20261211T220000Z
+STATUS:CONFIRMED
+SUMMARY:What Was Built\, What Was Born: Labor\, Land\, & the Body in 20th-C
+ entury American Art
+LOCATION:The Fralin Museum of Art | Albemarle County
+CATEGORIES:Art Galleries & Art Museums
+URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-what-was-
+ built-what-was-born-labor-land-body-20th-century-american-art
+END:VEVENT
+BEGIN:VEVENT
+UID:c862444c-43b5-47d7-999e-cf6205c14b7b@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261211T153000Z
+DTEND:20261211T163000Z
+STATUS:CONFIRMED
+SUMMARY:It’s Bin Fun: Sensory Play for Infants and Toddlers
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Early Literacy
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=206637629
+END:VEVENT
+BEGIN:VEVENT
+UID:5293c9a9-2d43-47a0-8e19-61d3fb22b558@charlottesville-community-calendar
+DTSTAMP:20261205T201416Z
+LAST-MODIFIED:20261205T201416Z
+SEQUENCE:1
+DTSTART:20261211T210000Z
+DTEND:20261212T003000Z
+STATUS:CONFIRMED
+SUMMARY:Chili Night at Eastwood
+LOCATION:Eastwood Farm and Winery | Albemarle County
+CATEGORIES:Food
+URL:https://www.visitcharlottesville.org/events/chili-night-at-eastwood-4/
+END:VEVENT
+BEGIN:VEVENT
+UID:70c29529-d7fb-45a0-bcfb-a521f1417648@charlottesville-community-calendar
+DTSTAMP:20261205T161446Z
+LAST-MODIFIED:20261205T161446Z
+SEQUENCE:0
+DTSTART:20261211T230000Z
+DTEND:20261212T020000Z
+STATUS:CONFIRMED
+SUMMARY:Let There Be Light
+LOCATION:Grounds surrounding the V. Earl Dickinson Building | Albemarle Cou
+ nty
+CATEGORIES:Fine Arts
+URL:https://www.pvcc.edu/fine-arts-and-performance/show/let-there-be-light-
+ 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:46c72bb2-80ce-4e02-bc44-e290612be5ea@charlottesville-community-calendar
+DTSTAMP:20261205T200236Z
+LAST-MODIFIED:20261205T200236Z
+SEQUENCE:0
+DTSTART:20261212T000000Z
+DTEND:20261212T020000Z
+STATUS:CONFIRMED
+SUMMARY:Second Fridays Under the Stars
+LOCATION:Education Building\, Ivy Creek Natural Area | Albemarle County
+CATEGORIES:Uncategorized
+URL:https://ivycreekfoundation.org/calendar/event/1182/2026/12/11/
+END:VEVENT
+BEGIN:VEVENT
+UID:07483550-4a09-47c3-b9c4-8f57178c2ee3@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+STATUS:CONFIRMED
+SUMMARY:Chill Out Corner
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts\, Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=211876698
+END:VEVENT
+BEGIN:VEVENT
+UID:27852466-dcf5-441a-9e41-be7dd08dca79@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261212T150000Z
+DTEND:20261212T160000Z
+STATUS:CONFIRMED
+SUMMARY:Paws to Read with Scout
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Early Literacy
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214361451
+END:VEVENT
+BEGIN:VEVENT
+UID:9d60deda-dd4d-426f-ad6d-8cae1eb88d0c@charlottesville-community-calendar
+DTSTAMP:20261205T161446Z
+LAST-MODIFIED:20261205T161446Z
+SEQUENCE:0
+DTSTART:20261212T150000Z
+DTEND:20261212T170000Z
+STATUS:CONFIRMED
+SUMMARY:PVCC Pottery Club Sale
+LOCATION:Room D114\, first floor of the V. Earl Dickinson Building. | Albem
+ arle County
+CATEGORIES:Fine Arts
+URL:https://www.pvcc.edu/fine-arts-and-performance/show/potterysale_2026
+END:VEVENT
+BEGIN:VEVENT
+UID:ab86f99d-1e09-428a-83a5-d893d41e0215@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261212T150000Z
+DTEND:20261212T153000Z
+STATUS:CONFIRMED
+SUMMARY:Saturday Stories & More!
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Early Literacy
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214364318
+END:VEVENT
+BEGIN:VEVENT
+UID:e79297fa-a247-430f-9613-cd97679fd639@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261212T160000Z
+DTEND:20261212T173000Z
+STATUS:CANCELLED
+SUMMARY:CANCELLED - Origami With Ari
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Arts & Crafts
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=205451680
+END:VEVENT
+BEGIN:VEVENT
+UID:8a0add4c-aae5-4d91-a397-65220665ca65@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261212T163000Z
+DTEND:20261212T173000Z
+STATUS:CONFIRMED
+SUMMARY:Dishes Around the World
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214092471
+END:VEVENT
+BEGIN:VEVENT
+UID:93e48bc1-7478-493e-a83c-26a00cc5b6cb@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261212T173000Z
+DTEND:20261212T190000Z
+STATUS:CONFIRMED
+SUMMARY:Susan Metallo and Jodi Meadows: Authors Visit
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Authors & Speakers
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=213499231
+END:VEVENT
+BEGIN:VEVENT
+UID:13f39176-369d-4465-bfc0-f2730cf41f49@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261212T190000Z
+DTEND:20261212T200000Z
+STATUS:CONFIRMED
+SUMMARY:Paws to Read with Hank
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=205756275
+END:VEVENT
+BEGIN:VEVENT
+UID:db3eabed-2250-4035-8634-8dfbc189b993@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261214T180000Z
+DTEND:20261214T200000Z
+STATUS:CONFIRMED
+SUMMARY:Knitting and Quilting Group
+LOCATION:Scottsville Library | Albemarle County
+CATEGORIES:Arts & Crafts
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=203840760
+END:VEVENT
+BEGIN:VEVENT
+UID:57780c4e-6683-478c-bcc0-4015414e3fac@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261214T230000Z
+DTEND:20261215T000000Z
+STATUS:CONFIRMED
+SUMMARY:Cookie Decorating & Holiday Card Making for Tweens
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Arts & Crafts
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=212252806
+END:VEVENT
+BEGIN:VEVENT
+UID:525e2e16-e461-4016-bf4f-df3a1ef1072d@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261215T000000Z
+DTEND:20261215T010000Z
+STATUS:CONFIRMED
+SUMMARY:Teen Advisory Board
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=193509838
+END:VEVENT
+BEGIN:VEVENT
+UID:03d19784-a3de-49b1-b700-1c0380a1a804@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261215T153000Z
+DTEND:20261215T163000Z
+STATUS:CONFIRMED
+SUMMARY:English Conversation Circle
+LOCATION:An In-person & Virtual\, Northside Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=204275940
+END:VEVENT
+BEGIN:VEVENT
+UID:be585c16-c3bd-4c0b-9dd7-47a3ea2a7048@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261215T153000Z
+DTEND:20261215T173000Z
+STATUS:CONFIRMED
+SUMMARY:Stitches
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts\, Workshops
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=194922123
+END:VEVENT
+BEGIN:VEVENT
+UID:d3b61c4d-3047-4e40-ad38-3ba9037e6e44@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261215T183000Z
+DTEND:20261215T220000Z
+STATUS:CONFIRMED
+SUMMARY:Mystery Book Group
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Book Clubs
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=193945556
+END:VEVENT
+BEGIN:VEVENT
+UID:5627f189-c2fb-4d01-87e4-421550ecefff@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261215T200000Z
+DTEND:20261215T210000Z
+STATUS:CONFIRMED
+SUMMARY:Art Drop-in: Wee Folk Ornaments
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Arts & Crafts
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=206658805
+END:VEVENT
+BEGIN:VEVENT
+UID:abf3559d-a01a-4b17-8e90-337f8b1fe61e@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261215T203000Z
+DTEND:20261215T213000Z
+STATUS:CONFIRMED
+SUMMARY:STEM Explorers: Makers\, Motion & Big Ideas
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Science & Technology
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=206446169
+END:VEVENT
+BEGIN:VEVENT
+UID:af66c3e0-8349-42c8-b42f-f281827267a5@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261215T230000Z
+DTEND:20261216T010000Z
+STATUS:CONFIRMED
+SUMMARY:Dungeons & Dragons
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Games & Recreation
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=201725746
+END:VEVENT
+BEGIN:VEVENT
+UID:2e1de166-8494-46ba-b5f2-7fe1bb7ea514@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261216T151500Z
+DTEND:20261216T161500Z
+STATUS:CONFIRMED
+SUMMARY:Preschool Playtime
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Early Literacy\, Games & Recreation
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=212897155
+END:VEVENT
+BEGIN:VEVENT
+UID:c70b523d-1eb5-4fa1-9840-211911905fa7@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261216T220000Z
+DTEND:20261216T230000Z
+STATUS:CONFIRMED
+SUMMARY:Creative Writing Club
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Writing
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=206369313
+END:VEVENT
+BEGIN:VEVENT
+UID:982e4209-2b93-4d8c-ba1e-6162fb4a8616@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261216T233000Z
+DTEND:20261217T010000Z
+STATUS:CONFIRMED
+SUMMARY:Rainbow Reads
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Book Clubs
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=213766026
+END:VEVENT
+BEGIN:VEVENT
+UID:17171936-1d64-483f-aa7e-7d17888c7a94@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261216T233000Z
+DTEND:20261217T013000Z
+STATUS:CONFIRMED
+SUMMARY:Wednesday Evening Book Group
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Book Clubs
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=206576746
+END:VEVENT
+BEGIN:VEVENT
+UID:ca4db6ed-c8c0-4b05-99c0-6c2c5cef7bc9@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261217T160000Z
+DTEND:20261217T164500Z
+STATUS:CONFIRMED
+SUMMARY:Baby Playtime
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Early Literacy\, Games & Recreation
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=212897189
+END:VEVENT
+BEGIN:VEVENT
+UID:01ed254a-972f-4db5-a9af-ccd73f936f40@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261217T203000Z
+DTEND:20261217T213000Z
+STATUS:CONFIRMED
+SUMMARY:STEM Explorers: Makers\, Motion and Big Ideas
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Science & Technology
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=205756511
+END:VEVENT
+BEGIN:VEVENT
+UID:3d62380d-bb96-4cf6-abdf-1a5ace759405@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261217T230000Z
+DTEND:20261218T010000Z
+STATUS:CONFIRMED
+SUMMARY:Plan with Me: Planner and Journal Craft Program
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=204276041
+END:VEVENT
+BEGIN:VEVENT
+UID:ec974a0a-5d15-4c08-9948-2e45f7157f3a@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261217T233000Z
+DTEND:20261218T010000Z
+STATUS:CONFIRMED
+SUMMARY:Next Step: Writing Workshop
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Writing
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=200118156
+END:VEVENT
+BEGIN:VEVENT
+UID:a5d5ce0c-5af3-4291-878c-fbdab494c6fd@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261218T143000Z
+DTEND:20261218T163000Z
+STATUS:CONFIRMED
+SUMMARY:Cereal Party
+LOCATION:Scottsville Library | Albemarle County
+CATEGORIES:Arts & Crafts\, Early Literacy\, Games & Recreation
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=206570900
+END:VEVENT
+BEGIN:VEVENT
+UID:e09cbd00-3af8-4da6-b4af-d9e577f60db7@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261218T170000Z
+DTEND:20261218T210000Z
+STATUS:CONFIRMED
+SUMMARY:Winter Wonderland Workshop
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Arts & Crafts
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=212409791
+END:VEVENT
+BEGIN:VEVENT
+UID:26ad65a4-a892-42f6-8240-e4628ee91bbd@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261218T180000Z
+DTEND:20261218T200000Z
+STATUS:CONFIRMED
+SUMMARY:Introduction to Zentangle with Dawn Bonner
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=211900555
+END:VEVENT
+BEGIN:VEVENT
+UID:9e01aac5-2654-4d78-b397-f059e25556b8@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261218T190000Z
+DTEND:20261218T210000Z
+STATUS:CONFIRMED
+SUMMARY:1-1 Tech Tutorial
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Science & Technology
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=211883202
+END:VEVENT
+BEGIN:VEVENT
+UID:0ca264d8-94cb-42c7-80f8-a59752214886@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261218T190000Z
+DTEND:20261218T201500Z
+STATUS:CONFIRMED
+SUMMARY:Weenie D&D
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Games & Recreation
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=207293801
+END:VEVENT
+BEGIN:VEVENT
+UID:fee1e859-7717-4ff0-aa36-237996d1df88@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261219T153000Z
+DTEND:20261219T161500Z
+STATUS:CONFIRMED
+SUMMARY:Yoga Storytime
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Early Literacy
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=212335987
+END:VEVENT
+BEGIN:VEVENT
+UID:9c0f8651-8038-4562-a330-3721c34243c0@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261219T180000Z
+DTEND:20261219T190000Z
+STATUS:CONFIRMED
+SUMMARY:Paws to Read with Clover
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Early Literacy
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=213766180
+END:VEVENT
+BEGIN:VEVENT
+UID:921803d3-74d2-432e-a044-d8636abfb5d9@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261219T200000Z
+DTEND:20261219T210000Z
+STATUS:CONFIRMED
+SUMMARY:Chess Club
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Games & Recreation
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=207288345
+END:VEVENT
+BEGIN:VEVENT
+UID:6f8d12e8-5b38-4e88-83fc-9ca308ad5005@charlottesville-community-calendar
+DTSTAMP:20261205T200236Z
+LAST-MODIFIED:20261205T200236Z
+SEQUENCE:0
+DTSTART:20261220T190000Z
+STATUS:CONFIRMED
+SUMMARY:Historic River View Farm Tour
+LOCATION:Historic River View Farm | Albemarle County
+CATEGORIES:Uncategorized
+URL:https://ivycreekfoundation.org/calendar/event/1361/
+END:VEVENT
+BEGIN:VEVENT
+UID:b7375aa6-3945-490f-b7f2-3ecf4bbbeac0@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261221T180000Z
+DTEND:20261221T200000Z
+STATUS:CONFIRMED
+SUMMARY:Knitting and Quilting Group
+LOCATION:Scottsville Library | Albemarle County
+CATEGORIES:Arts & Crafts
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=203840761
+END:VEVENT
+BEGIN:VEVENT
+UID:642fc8be-51d4-47ee-bddf-58c60b20b60b@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261221T190000Z
+DTEND:20261221T200000Z
+STATUS:CONFIRMED
+SUMMARY:Midwinter Tea Party
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=206658731
+END:VEVENT
+BEGIN:VEVENT
+UID:bb7f04c9-9f5f-4ab4-b607-973d72e4eefc@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261221T230000Z
+DTEND:20261222T013000Z
+STATUS:CONFIRMED
+SUMMARY:Dead Poets Society Movie Party
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts\, Films
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=210831564
+END:VEVENT
+BEGIN:VEVENT
+UID:19cc8ad5-0278-45b1-bc8c-d4c967fd0fe4@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261222T153000Z
+DTEND:20261222T163000Z
+STATUS:CONFIRMED
+SUMMARY:English Conversation Circle
+LOCATION:An In-person & Virtual\, Northside Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=204275941
+END:VEVENT
+BEGIN:VEVENT
+UID:ca90f6eb-1f27-40af-9e3c-f254626e3703@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261222T153000Z
+DTEND:20261222T173000Z
+STATUS:CONFIRMED
+SUMMARY:Stitches
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts\, Workshops
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=194922124
+END:VEVENT
+BEGIN:VEVENT
+UID:a2fa9502-7612-491a-96af-79f97498319e@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261222T180000Z
+DTEND:20261222T200000Z
+STATUS:CONFIRMED
+SUMMARY:TMNT Movie Party (1990's)
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Films
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=207291045
+END:VEVENT
+BEGIN:VEVENT
+UID:2ae6d7ee-2408-4ac0-804e-e0bbbf156e00@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261222T233000Z
+DTEND:20261223T003000Z
+STATUS:CANCELLED
+SUMMARY:CANCELLED - Art of Joy
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Arts & Crafts
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=205451686
+END:VEVENT
+BEGIN:VEVENT
+UID:12cfdb04-5560-4d9e-b28b-51e42b2890f6@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261223T153000Z
+DTEND:20261223T163000Z
+STATUS:CONFIRMED
+SUMMARY:Paper Bag Gingerbread House
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=213493119
+END:VEVENT
+BEGIN:VEVENT
+UID:98c44636-446c-4de6-9d9c-a8656471b353@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261223T200000Z
+DTEND:20261223T210000Z
+STATUS:CONFIRMED
+SUMMARY:Graham Cracker Gingerbread House
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=213493204
+END:VEVENT
+BEGIN:VEVENT
+UID:8c6274de-1b0e-45d8-a381-ffcc97176ef5@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261228T180000Z
+DTEND:20261228T200000Z
+STATUS:CONFIRMED
+SUMMARY:Knitting and Quilting Group
+LOCATION:Scottsville Library | Albemarle County
+CATEGORIES:Arts & Crafts
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=203840762
+END:VEVENT
+BEGIN:VEVENT
+UID:3bef6bf7-6584-4847-8c9b-82f8d5bb4751@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261228T200000Z
+DTEND:20261228T210000Z
+STATUS:CONFIRMED
+SUMMARY:Tween Board Games
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Games & Recreation
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=213493280
+END:VEVENT
+BEGIN:VEVENT
+UID:ec87572f-f2b4-4b29-9501-4e6215eb196f@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261229T000000Z
+DTEND:20261229T010000Z
+STATUS:CONFIRMED
+SUMMARY:Novel Chat
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Book Clubs
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=206369336
+END:VEVENT
+BEGIN:VEVENT
+UID:c5581ffc-64b0-4bf1-bae4-44602a5bf4f4@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261229T153000Z
+DTEND:20261229T163000Z
+STATUS:CONFIRMED
+SUMMARY:English Conversation Circle
+LOCATION:An In-person & Virtual\, Northside Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=204275942
+END:VEVENT
+BEGIN:VEVENT
+UID:b1494fd0-c42e-48a6-875b-12ef45c6eaf0@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261229T153000Z
+DTEND:20261229T173000Z
+STATUS:CONFIRMED
+SUMMARY:Stitches
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts\, Workshops
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=194922125
+END:VEVENT
+BEGIN:VEVENT
+UID:8174a662-58c0-4ab4-8217-04685ac495f2@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261229T200000Z
+DTEND:20261229T210000Z
+STATUS:CONFIRMED
+SUMMARY:Chess Club
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Games & Recreation
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=207288383
+END:VEVENT
+BEGIN:VEVENT
+UID:7122dc8f-7718-4dec-a037-b5dd77e58fba@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261229T203000Z
+DTEND:20261229T220000Z
+STATUS:CONFIRMED
+SUMMARY:Stitches Handwork Group
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Arts & Crafts
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=205756311
+END:VEVENT
+BEGIN:VEVENT
+UID:c72838a8-8c54-40f9-bfea-87155c5d0925@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261230T160000Z
+DTEND:20261230T220000Z
+STATUS:CONFIRMED
+SUMMARY:LEGO Extravaganza
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Games & Recreation
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214361445
+END:VEVENT
+BEGIN:VEVENT
+UID:daf82a6c-29dc-405a-ab63-2f0dcac03bed@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261230T190000Z
+DTEND:20261230T204000Z
+STATUS:CONFIRMED
+SUMMARY:Afternoon at the Movies
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Films
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=206658909
+END:VEVENT
+BEGIN:VEVENT
+UID:eb26f200-0ef9-49b6-a327-b469239f93a8@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261231T153000Z
+DTEND:20261231T173000Z
+STATUS:CONFIRMED
+SUMMARY:Noon Year's Eve Silent Disco Party
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Games & Recreation
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=212985661
+END:VEVENT
+BEGIN:VEVENT
+UID:a7b9e0e9-7087-4a08-bd91-8be78263a299@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20261231T163000Z
+DTEND:20261231T170000Z
+STATUS:CONFIRMED
+SUMMARY:Noon Year's Eve
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Games & Recreation
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214361597
+END:VEVENT
+BEGIN:VEVENT
+UID:972e70f5-e82f-4750-93f8-c34c7dcdb4ce@charlottesville-community-calendar
+DTSTAMP:20261205T200236Z
+LAST-MODIFIED:20261205T200236Z
+SEQUENCE:0
+DTSTART:20270102T123000Z
+DTEND:20270102T143000Z
+STATUS:CONFIRMED
+SUMMARY:First Saturday Bird Walk
+LOCATION:Ivy Creek Natural Area and Historic River View Farm | Albemarle Co
+ unty
+CATEGORIES:Uncategorized
+URL:https://ivycreekfoundation.org/calendar/event/368/2027/01/02/
+END:VEVENT
+BEGIN:VEVENT
+UID:e23b4dac-9256-4ad0-b601-e7c6cae36b60@charlottesville-community-calendar
+DTSTAMP:20261205T200236Z
+LAST-MODIFIED:20261205T200236Z
+SEQUENCE:0
+DTSTART:20270102T123000Z
+DTEND:20270102T143000Z
+STATUS:CONFIRMED
+SUMMARY:Young Birder’s Club
+LOCATION:Ivy Creek Natural Area parking lot | Albemarle County
+CATEGORIES:Uncategorized
+URL:https://ivycreekfoundation.org/calendar/event/223/2027/01/02/
+END:VEVENT
+BEGIN:VEVENT
+UID:3590b1ea-ae0f-46f1-a44e-e51352a7166f@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270104T220000Z
+DTEND:20270104T233000Z
+STATUS:CONFIRMED
+SUMMARY:Basic Sewing
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts\, Workshops
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=193605564
+END:VEVENT
+BEGIN:VEVENT
+UID:c37a681b-9058-46fe-ba59-ab3592f13ef8@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270104T233000Z
+DTEND:20270105T003000Z
+STATUS:CONFIRMED
+SUMMARY:Pre-Teen Advisory Board
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=206640820
+END:VEVENT
+BEGIN:VEVENT
+UID:3946b7b1-fb90-41b7-9d32-715ad413824a@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270105T000000Z
+DTEND:20270105T013000Z
+STATUS:CONFIRMED
+SUMMARY:Crozet Library Monday Night Book Group.
+LOCATION:An In-person & Virtual\, Crozet Library | Albemarle County
+CATEGORIES:Book Clubs
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=205448769
+END:VEVENT
+BEGIN:VEVENT
+UID:2636d693-7398-4493-9346-8bc5bdfc92c2@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270105T150000Z
+DTEND:20270105T170000Z
+STATUS:CONFIRMED
+SUMMARY:Pint by Pint
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214426483
+END:VEVENT
+BEGIN:VEVENT
+UID:c0aa70d1-dc72-47d8-9633-974a159d756d@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270105T153000Z
+DTEND:20270105T163000Z
+STATUS:CONFIRMED
+SUMMARY:English Conversation Circle
+LOCATION:An In-person & Virtual\, Northside Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214838946
+END:VEVENT
+BEGIN:VEVENT
+UID:3875843f-555a-47cf-9997-c24b4af22c68@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270105T153000Z
+DTEND:20270105T173000Z
+STATUS:CONFIRMED
+SUMMARY:Stitches
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts\, Workshops
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=194922126
+END:VEVENT
+BEGIN:VEVENT
+UID:141bdb30-1afa-42c3-a367-afcd1d57d739@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270105T190000Z
+DTEND:20270105T210000Z
+STATUS:CONFIRMED
+SUMMARY:Creativi-TEA
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Arts & Crafts
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=204304421
+END:VEVENT
+BEGIN:VEVENT
+UID:58b7ec41-f4bb-43fb-b8d2-572be9ccd845@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270105T230000Z
+DTEND:20270106T000000Z
+STATUS:CONFIRMED
+SUMMARY:Plot Twist Book Club
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Book Clubs
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=204177878
+END:VEVENT
+BEGIN:VEVENT
+UID:d8f7c014-bd4e-4881-9d2b-bee29180e0a0@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270106T000000Z
+DTEND:20270106T013000Z
+STATUS:CONFIRMED
+SUMMARY:Prime Suspects: A Mystery Book Club
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Book Clubs
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=213481414
+END:VEVENT
+BEGIN:VEVENT
+UID:a24bb65e-5313-49c0-9d6d-3024cac33c81@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270106T230000Z
+DTEND:20270107T000000Z
+STATUS:CONFIRMED
+SUMMARY:Cocktails and Crime
+LOCATION:2025 Library Ave. Crozet\, VA 22932 | Albemarle County
+CATEGORIES:Book Clubs
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=207072917
+END:VEVENT
+BEGIN:VEVENT
+UID:78a0b914-37f0-4078-bde9-2468baec0976@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270106T233000Z
+DTEND:20270107T010000Z
+STATUS:CONFIRMED
+SUMMARY:Next Step: Writing Workshop
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Writing
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=200060885
+END:VEVENT
+BEGIN:VEVENT
+UID:2651a510-9fc1-41df-8869-41a1dbdc0eb6@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270107T230000Z
+DTEND:20270108T010000Z
+STATUS:CONFIRMED
+SUMMARY:Plan with Me: Planner and Journal Craft Program
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214839021
+END:VEVENT
+BEGIN:VEVENT
+UID:45f9925c-2d57-4e94-9696-0ca80d2219aa@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270112T000000Z
+DTEND:20270112T010000Z
+STATUS:CONFIRMED
+SUMMARY:Teen Advisory Board
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=193509839
+END:VEVENT
+BEGIN:VEVENT
+UID:26fb2633-0de9-4a17-9671-59968333cb34@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270112T153000Z
+DTEND:20270112T163000Z
+STATUS:CONFIRMED
+SUMMARY:English Conversation Circle
+LOCATION:An In-person & Virtual\, Northside Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214838947
+END:VEVENT
+BEGIN:VEVENT
+UID:583855df-07fd-4f9d-a68f-e1bd5e6e095b@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270112T153000Z
+DTEND:20270112T173000Z
+STATUS:CONFIRMED
+SUMMARY:Stitches
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts\, Workshops
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214951041
+END:VEVENT
+BEGIN:VEVENT
+UID:3d877047-e7c0-4b38-9ef1-50b55cf62f50@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270112T210000Z
+DTEND:20270112T220000Z
+STATUS:CONFIRMED
+SUMMARY:Paws to Read with Piper
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214766093
+END:VEVENT
+BEGIN:VEVENT
+UID:e23bbfed-1a09-4119-9458-782faf3aaff1@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270112T233000Z
+DTEND:20270113T003000Z
+STATUS:CONFIRMED
+SUMMARY:Teen Advisory Board
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=194753350
+END:VEVENT
+BEGIN:VEVENT
+UID:e6d6dfd2-a144-4209-8cc1-edacb0679b5e@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270113T220000Z
+DTEND:20270113T230000Z
+STATUS:CONFIRMED
+SUMMARY:Creative Writing Club
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Writing
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=213480920
+END:VEVENT
+BEGIN:VEVENT
+UID:eab08ec8-b45f-453f-98d5-123be28f2d8d@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270114T150000Z
+DTEND:20270114T154000Z
+STATUS:CONFIRMED
+SUMMARY:Preschool Family Storytime
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Early Literacy
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214417784
+END:VEVENT
+BEGIN:VEVENT
+UID:2b1ebb71-d618-4692-a3e3-5e98af5533d3@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270116T160000Z
+DTEND:20270116T170000Z
+STATUS:CONFIRMED
+SUMMARY:Paws to Read with Hank
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214895196
+END:VEVENT
+BEGIN:VEVENT
+UID:bd30bd18-2570-4ed7-8770-2f334cb867b8@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270116T190000Z
+DTEND:20270116T210000Z
+STATUS:CONFIRMED
+SUMMARY:Cozy Manga Café
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=213342356
+END:VEVENT
+BEGIN:VEVENT
+UID:c14e3e63-5bcf-4f3a-8c0f-fca66782cae6@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270119T150000Z
+DTEND:20270119T200000Z
+STATUS:CONFIRMED
+SUMMARY:American Red Cross Blood Drive
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214021016
+END:VEVENT
+BEGIN:VEVENT
+UID:12060fc3-dc4b-41f7-a924-6b942a292794@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270119T153000Z
+DTEND:20270119T163000Z
+STATUS:CONFIRMED
+SUMMARY:English Conversation Circle
+LOCATION:An In-person & Virtual\, Northside Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214838948
+END:VEVENT
+BEGIN:VEVENT
+UID:4f8d1526-06b6-4cb6-b7fd-426c396337e4@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270119T153000Z
+DTEND:20270119T173000Z
+STATUS:CONFIRMED
+SUMMARY:Stitches
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts\, Workshops
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214951042
+END:VEVENT
+BEGIN:VEVENT
+UID:7e5d8a89-ff89-4b50-8a52-45333994d757@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270119T200000Z
+DTEND:20270119T210000Z
+STATUS:CONFIRMED
+SUMMARY:LEGO at the Library
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Games & Recreation
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214888236
+END:VEVENT
+BEGIN:VEVENT
+UID:4e520b1a-83fb-4647-bfe8-650a4be5e702@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270119T210000Z
+DTEND:20270119T220000Z
+STATUS:CONFIRMED
+SUMMARY:Tween Board Games
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Games & Recreation
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214821496
+END:VEVENT
+BEGIN:VEVENT
+UID:f0310eb6-d4b0-4ef3-9346-9437ba07d230@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270119T230000Z
+DTEND:20270120T010000Z
+STATUS:CONFIRMED
+SUMMARY:Dungeons & Dragons
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Games & Recreation
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=201725747
+END:VEVENT
+BEGIN:VEVENT
+UID:a83a7ee2-92b0-477c-8680-b9f86c46bd6e@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270120T203000Z
+DTEND:20270120T213000Z
+STATUS:CONFIRMED
+SUMMARY:STEM Explorers: Makers\, Motion & Big Ideas
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Science & Technology
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214823951
+END:VEVENT
+BEGIN:VEVENT
+UID:eb50b075-2add-4362-8d5d-404b4ae52540@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270121T000000Z
+DTEND:20270121T013000Z
+STATUS:CONFIRMED
+SUMMARY:Wednesday Evening Book Group
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Book Clubs
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=206576747
+END:VEVENT
+BEGIN:VEVENT
+UID:f87e06b4-13e0-4cb9-97ea-2eab84127747@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270121T150000Z
+DTEND:20270121T154000Z
+STATUS:CONFIRMED
+SUMMARY:Preschool Family Storytime
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Early Literacy
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214417785
+END:VEVENT
+BEGIN:VEVENT
+UID:fc401456-063b-4975-a147-3f153db54d6f@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270121T230000Z
+DTEND:20270122T010000Z
+STATUS:CONFIRMED
+SUMMARY:Plan with Me: Planner and Journal Craft Program
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214839037
+END:VEVENT
+BEGIN:VEVENT
+UID:4de11c60-8e29-469e-a9f8-48a543668f5f@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270121T233000Z
+DTEND:20270122T010000Z
+STATUS:CONFIRMED
+SUMMARY:Next Step: Writing Workshop
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Writing
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=200118157
+END:VEVENT
+BEGIN:VEVENT
+UID:dae2d44b-b8f7-4ec7-913c-e2a712dc36e3@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270122T151500Z
+DTEND:20270122T161500Z
+STATUS:CONFIRMED
+SUMMARY:Preschool Playtime
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Early Literacy
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214823206
+END:VEVENT
+BEGIN:VEVENT
+UID:24121aa1-641d-4b71-bc28-9dcb0e5c9d74@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270123T150000Z
+DTEND:20270123T153000Z
+STATUS:CONFIRMED
+SUMMARY:Saturday Stories & More!
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Early Literacy
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214364319
+END:VEVENT
+BEGIN:VEVENT
+UID:d147a4ba-c9b6-4b63-b298-723832ffcfd8@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270123T200000Z
+DTEND:20270123T211500Z
+STATUS:CONFIRMED
+SUMMARY:L is for LEGO
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Games & Recreation\, Science & Technology\, Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=194719023
+END:VEVENT
+BEGIN:VEVENT
+UID:ca87f912-ba44-4e6f-88fa-29146ae19f8f@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270125T230000Z
+DTEND:20270126T003000Z
+STATUS:CONFIRMED
+SUMMARY:Nonviolent Communication
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Workshops
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214832195
+END:VEVENT
+BEGIN:VEVENT
+UID:c04af13b-6bb5-40b2-a6fd-08bdd0e3db94@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270125T233000Z
+DTEND:20270126T014500Z
+STATUS:CONFIRMED
+SUMMARY:Grown-Up Game Night
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Games & Recreation
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214951010
+END:VEVENT
+BEGIN:VEVENT
+UID:ceb40997-8877-47d7-a809-062a36beac0b@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270126T153000Z
+DTEND:20270126T163000Z
+STATUS:CONFIRMED
+SUMMARY:English Conversation Circle
+LOCATION:An In-person & Virtual\, Northside Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214838949
+END:VEVENT
+BEGIN:VEVENT
+UID:8cf23071-aae2-419f-b57d-78553261f4b9@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270126T153000Z
+DTEND:20270126T173000Z
+STATUS:CONFIRMED
+SUMMARY:Stitches
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts\, Workshops
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214951043
+END:VEVENT
+BEGIN:VEVENT
+UID:d9f81611-d249-4c9e-a52d-0bf09f6bdcbe@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270126T180000Z
+DTEND:20270126T193000Z
+STATUS:CONFIRMED
+SUMMARY:Mystery Book Group
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Book Clubs
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=213487891
+END:VEVENT
+BEGIN:VEVENT
+UID:a2fa0f29-5f92-4e7b-9fe4-a9ba66f773c1@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270126T203000Z
+DTEND:20270126T220000Z
+STATUS:CONFIRMED
+SUMMARY:Stitches Handwork Group
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Arts & Crafts
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214418764
+END:VEVENT
+BEGIN:VEVENT
+UID:99e25ac9-c373-4679-aab5-2012a5ab209e@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270127T220000Z
+DTEND:20270127T230000Z
+STATUS:CONFIRMED
+SUMMARY:Creative Writing Club
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Writing
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=213480921
+END:VEVENT
+BEGIN:VEVENT
+UID:b410188d-bdf9-4184-a4dd-b4b51f9d2114@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270127T233000Z
+DTEND:20270128T010000Z
+STATUS:CONFIRMED
+SUMMARY:Rainbow Reads
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Book Clubs
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214951100
+END:VEVENT
+BEGIN:VEVENT
+UID:04be74d9-2e91-4295-acc1-93e06562ce8a@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270128T150000Z
+DTEND:20270128T154000Z
+STATUS:CONFIRMED
+SUMMARY:Preschool Family Storytime
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Early Literacy
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214417786
+END:VEVENT
+BEGIN:VEVENT
+UID:1c9486d0-fc28-4d76-97c7-b1adedd6850e@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270128T203000Z
+DTEND:20270128T213000Z
+STATUS:CONFIRMED
+SUMMARY:STEM Explorers: Makers\, Motion and Big Ideas
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Science & Technology
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214766118
+END:VEVENT
+BEGIN:VEVENT
+UID:d7a3f9fa-95ec-4437-a66f-c8f41cc78c25@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270128T214500Z
+DTEND:20270128T230000Z
+STATUS:CONFIRMED
+SUMMARY:Weenie D&D
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Games & Recreation
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214781002
+END:VEVENT
+BEGIN:VEVENT
+UID:b1fde283-a01a-41e4-8966-e67b390545ac@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270201T233000Z
+DTEND:20270202T003000Z
+STATUS:CONFIRMED
+SUMMARY:Pre-Teen Advisory Board
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=206640821
+END:VEVENT
+BEGIN:VEVENT
+UID:766cfb4d-ab75-4d21-aab8-cbde2b8ef5cb@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270202T000000Z
+DTEND:20270202T013000Z
+STATUS:CONFIRMED
+SUMMARY:Crozet Library Monday Night Book Group.
+LOCATION:An In-person & Virtual\, Crozet Library | Albemarle County
+CATEGORIES:Book Clubs
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=205448770
+END:VEVENT
+BEGIN:VEVENT
+UID:6f98fa96-0096-4268-8c44-549755028783@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270202T153000Z
+DTEND:20270202T163000Z
+STATUS:CONFIRMED
+SUMMARY:English Conversation Circle
+LOCATION:An In-person & Virtual\, Northside Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214838950
+END:VEVENT
+BEGIN:VEVENT
+UID:09101d78-f009-442f-a00b-3319e3bea169@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270202T153000Z
+DTEND:20270202T173000Z
+STATUS:CONFIRMED
+SUMMARY:Stitches
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts\, Workshops
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214951044
+END:VEVENT
+BEGIN:VEVENT
+UID:b6791ef5-1c99-476f-84ff-672dfeb1e1f2@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270202T190000Z
+DTEND:20270202T210000Z
+STATUS:CONFIRMED
+SUMMARY:Creativi-TEA
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Arts & Crafts
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=204304422
+END:VEVENT
+BEGIN:VEVENT
+UID:2f6f1261-d201-4805-9dc9-734014b1cf3f@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270203T000000Z
+DTEND:20270203T013000Z
+STATUS:CONFIRMED
+SUMMARY:Prime Suspects: A Mystery Book Club
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Book Clubs
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=213481415
+END:VEVENT
+BEGIN:VEVENT
+UID:0c67168e-368e-45dc-9c53-08a15f79e215@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270203T230000Z
+DTEND:20270204T000000Z
+STATUS:CONFIRMED
+SUMMARY:Cocktails and Crime
+LOCATION:2025 Library Ave. Crozet\, VA 22932 | Albemarle County
+CATEGORIES:Book Clubs
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214086925
+END:VEVENT
+BEGIN:VEVENT
+UID:8bf15603-a611-4b79-bba7-050f7332ec50@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270203T233000Z
+DTEND:20270204T010000Z
+STATUS:CONFIRMED
+SUMMARY:Next Step: Writing Workshop
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Writing
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=200060886
+END:VEVENT
+BEGIN:VEVENT
+UID:4a42a177-892f-4d36-ac97-61b222ec49c8@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270204T000000Z
+DTEND:20270204T010000Z
+STATUS:CONFIRMED
+SUMMARY:Be Smart For Kids: secure gun storage conversation
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Authors & Speakers
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214885925
+END:VEVENT
+BEGIN:VEVENT
+UID:30b1d639-cd4e-4a20-a698-d6f67707d6ba@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270204T150000Z
+DTEND:20270204T154000Z
+STATUS:CONFIRMED
+SUMMARY:Preschool Family Storytime
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Early Literacy
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214417787
+END:VEVENT
+BEGIN:VEVENT
+UID:7846582a-719f-4a9a-9351-95556a6135a2@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270204T230000Z
+DTEND:20270205T010000Z
+STATUS:CONFIRMED
+SUMMARY:Plan with Me: Planner and Journal Craft Program
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214839022
+END:VEVENT
+BEGIN:VEVENT
+UID:d0868421-7e43-487c-836b-a4fa9ea44eab@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270205T170000Z
+DTEND:20270205T180000Z
+STATUS:CONFIRMED
+SUMMARY:First Friday Nature Book Group
+LOCATION:Scottsville Library | Albemarle County
+CATEGORIES:Book Clubs
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=212504066
+END:VEVENT
+BEGIN:VEVENT
+UID:3fce7a31-acaf-4e09-8520-6c33b107100a@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270206T160000Z
+DTEND:20270206T164500Z
+STATUS:CONFIRMED
+SUMMARY:Charlottesville Ballet Academy Student Ensemble
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts\, Workshops
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=211883231
+END:VEVENT
+BEGIN:VEVENT
+UID:2c54c142-9009-42ae-8930-8ce01d0a0682@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270209T153000Z
+DTEND:20270209T163000Z
+STATUS:CONFIRMED
+SUMMARY:English Conversation Circle
+LOCATION:An In-person & Virtual\, Northside Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214838951
+END:VEVENT
+BEGIN:VEVENT
+UID:c818af40-eb90-4cd2-a424-d23282e9e911@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270209T153000Z
+DTEND:20270209T173000Z
+STATUS:CONFIRMED
+SUMMARY:Stitches
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts\, Workshops
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214951045
+END:VEVENT
+BEGIN:VEVENT
+UID:d9e490ce-7a1b-4735-be4d-fb36a790b2d5@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270209T210000Z
+DTEND:20270209T220000Z
+STATUS:CONFIRMED
+SUMMARY:Paws to Read with Piper
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214766094
+END:VEVENT
+BEGIN:VEVENT
+UID:9f0cd8b8-cb89-4c98-9282-a76e7f61b2a5@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270210T220000Z
+DTEND:20270210T230000Z
+STATUS:CONFIRMED
+SUMMARY:Creative Writing Club
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Writing
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=213480922
+END:VEVENT
+BEGIN:VEVENT
+UID:d092e496-60c4-4fa1-93ea-2efc047a022e@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270211T150000Z
+DTEND:20270211T154000Z
+STATUS:CONFIRMED
+SUMMARY:Preschool Family Storytime
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Early Literacy
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214417788
+END:VEVENT
+BEGIN:VEVENT
+UID:bef52b70-6c7a-4ec6-ba24-1576439d6c1c@charlottesville-community-calendar
+DTSTAMP:20261205T161446Z
+LAST-MODIFIED:20261205T161446Z
+SEQUENCE:0
+DTSTART:20270212T000000Z
+STATUS:CONFIRMED
+SUMMARY:"One Mic Stand" Spoken Word Open Mic Night
+LOCATION:Maxwell Theatre\, 2nd floor\, V. Earl Dickinson Building | Albemar
+ le County
+CATEGORIES:Fine Arts
+URL:https://www.pvcc.edu/fine-arts-and-performance/show/one-mic-stand-Feb11
+END:VEVENT
+BEGIN:VEVENT
+UID:f91c0b49-e14d-4dec-a871-2f1b8daf82d1@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270213T150000Z
+DTEND:20270213T153000Z
+STATUS:CONFIRMED
+SUMMARY:Saturday Stories & More!
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Early Literacy
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214364320
+END:VEVENT
+BEGIN:VEVENT
+UID:3db18eed-a573-4e53-b30c-4c0add3218b3@charlottesville-community-calendar
+DTSTAMP:20261205T161446Z
+LAST-MODIFIED:20261205T161446Z
+SEQUENCE:0
+DTSTART:20270214T003000Z
+STATUS:CONFIRMED
+SUMMARY:The Legendary Ingramettes
+LOCATION:Main Stage Theatre\, V. Earl Dickinson Building | Albemarle County
+CATEGORIES:Fine Arts
+URL:https://www.pvcc.edu/fine-arts-and-performance/show/legendary-ingramett
+ es
+END:VEVENT
+BEGIN:VEVENT
+UID:ba93639b-5dfa-4141-9146-1b118d5a8dfc@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270216T153000Z
+DTEND:20270216T163000Z
+STATUS:CONFIRMED
+SUMMARY:English Conversation Circle
+LOCATION:An In-person & Virtual\, Northside Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214838952
+END:VEVENT
+BEGIN:VEVENT
+UID:2326665a-3f28-4e35-8f3d-d42fa869e6c8@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270216T153000Z
+DTEND:20270216T173000Z
+STATUS:CONFIRMED
+SUMMARY:Stitches
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts\, Workshops
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214951046
+END:VEVENT
+BEGIN:VEVENT
+UID:02c0a34f-16e1-4c7d-a30c-4208a887e19c@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270216T230000Z
+DTEND:20270217T010000Z
+STATUS:CONFIRMED
+SUMMARY:Dungeons & Dragons
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Games & Recreation
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214023690
+END:VEVENT
+BEGIN:VEVENT
+UID:a43163ed-92f6-4e1c-ba0d-4bb7b05d74b5@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270217T203000Z
+DTEND:20270217T213000Z
+STATUS:CONFIRMED
+SUMMARY:STEM Explorers: Makers\, Motion & Big Ideas
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Science & Technology
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214823952
+END:VEVENT
+BEGIN:VEVENT
+UID:811dd3a3-5222-4c49-a9d1-875f455a08f6@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270218T000000Z
+DTEND:20270218T013000Z
+STATUS:CONFIRMED
+SUMMARY:Wednesday Evening Book Group
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Book Clubs
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=206576748
+END:VEVENT
+BEGIN:VEVENT
+UID:30f09dfd-2f7e-45b9-974b-bdbfae2c8d83@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270218T150000Z
+DTEND:20270218T154000Z
+STATUS:CONFIRMED
+SUMMARY:Preschool Family Storytime
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Early Literacy
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214417789
+END:VEVENT
+BEGIN:VEVENT
+UID:71a4e9bd-2a4b-4173-8898-1843a32d4150@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270218T230000Z
+DTEND:20270219T010000Z
+STATUS:CONFIRMED
+SUMMARY:Plan with Me: Planner and Journal Craft Program
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214839038
+END:VEVENT
+BEGIN:VEVENT
+UID:882d4d8c-551b-43ff-bd55-9486ca7b5b79@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270218T233000Z
+DTEND:20270219T010000Z
+STATUS:CONFIRMED
+SUMMARY:Next Step: Writing Workshop
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Writing
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=200118158
+END:VEVENT
+BEGIN:VEVENT
+UID:83771797-da49-43ec-974f-3c98bfdbbc88@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270220T160000Z
+DTEND:20270220T170000Z
+STATUS:CONFIRMED
+SUMMARY:Paws to Read with Hank
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214895197
+END:VEVENT
+BEGIN:VEVENT
+UID:c3039b0b-8431-4b07-9013-98ca83960d65@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270222T230000Z
+DTEND:20270223T003000Z
+STATUS:CONFIRMED
+SUMMARY:Nonviolent Communication
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Workshops
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214832196
+END:VEVENT
+BEGIN:VEVENT
+UID:b74b0334-d09e-45e1-b7f6-0428848de6a3@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270223T153000Z
+DTEND:20270223T163000Z
+STATUS:CONFIRMED
+SUMMARY:English Conversation Circle
+LOCATION:An In-person & Virtual\, Northside Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214838953
+END:VEVENT
+BEGIN:VEVENT
+UID:483e8db9-3d88-4336-8201-c66390e39654@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270223T153000Z
+DTEND:20270223T173000Z
+STATUS:CONFIRMED
+SUMMARY:Stitches
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts\, Workshops
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214951047
+END:VEVENT
+BEGIN:VEVENT
+UID:6886d3d7-a468-45a9-8c09-ade75514e211@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270223T180000Z
+DTEND:20270223T193000Z
+STATUS:CONFIRMED
+SUMMARY:Mystery Book Group
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Book Clubs
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=213487892
+END:VEVENT
+BEGIN:VEVENT
+UID:126e9c83-7727-4c54-b487-387649b68da2@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270223T203000Z
+DTEND:20270223T220000Z
+STATUS:CONFIRMED
+SUMMARY:Stitches Handwork Group
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Arts & Crafts
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214418765
+END:VEVENT
+BEGIN:VEVENT
+UID:2ffa8677-efe3-4a35-9df2-bf8d5acf4f38@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270224T220000Z
+DTEND:20270224T230000Z
+STATUS:CONFIRMED
+SUMMARY:Creative Writing Club
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Writing
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=213480923
+END:VEVENT
+BEGIN:VEVENT
+UID:34b2b50b-f5fc-431e-8738-22727e9ec5fa@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270225T150000Z
+DTEND:20270225T154000Z
+STATUS:CONFIRMED
+SUMMARY:Preschool Family Storytime
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Early Literacy
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214417790
+END:VEVENT
+BEGIN:VEVENT
+UID:d7c2ab3b-4830-4e9c-8fda-67c83029b0cc@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270225T203000Z
+DTEND:20270225T213000Z
+STATUS:CONFIRMED
+SUMMARY:STEM Explorers: Makers\, Motion and Big Ideas
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Science & Technology
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214766119
+END:VEVENT
+BEGIN:VEVENT
+UID:12346e5d-01d5-4ffd-bb59-dc3c872e4390@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270225T214500Z
+DTEND:20270225T230000Z
+STATUS:CONFIRMED
+SUMMARY:Weenie D&D
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Games & Recreation
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214781003
+END:VEVENT
+BEGIN:VEVENT
+UID:b6b0f432-3e35-455a-8225-a48a3da956d6@charlottesville-community-calendar
+DTSTAMP:20261205T161446Z
+LAST-MODIFIED:20261205T161446Z
+SEQUENCE:0
+DTSTART:20270228T200000Z
+STATUS:CONFIRMED
+SUMMARY:The French Perspective
+LOCATION:Main Stage Theatre\, V. Earl Dickinson Building | Albemarle County
+CATEGORIES:Fine Arts
+URL:https://www.pvcc.edu/fine-arts-and-performance/show/french_perspective
+END:VEVENT
+BEGIN:VEVENT
+UID:a01b308c-877c-4bd0-9ec5-4d8a6ce1d4a6@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270301T233000Z
+DTEND:20270302T003000Z
+STATUS:CONFIRMED
+SUMMARY:Pre-Teen Advisory Board
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=206640822
+END:VEVENT
+BEGIN:VEVENT
+UID:3bff83ce-eab0-46fc-b6f3-b6a85753f886@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270302T000000Z
+DTEND:20270302T013000Z
+STATUS:CONFIRMED
+SUMMARY:Crozet Library Monday Night Book Group.
+LOCATION:An In-person & Virtual\, Crozet Library | Albemarle County
+CATEGORIES:Book Clubs
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=205448771
+END:VEVENT
+BEGIN:VEVENT
+UID:02c8782f-8b38-4570-8908-12f3890772f1@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270302T153000Z
+DTEND:20270302T163000Z
+STATUS:CONFIRMED
+SUMMARY:English Conversation Circle
+LOCATION:An In-person & Virtual\, Northside Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214838954
+END:VEVENT
+BEGIN:VEVENT
+UID:b4ec038f-45f0-423e-bda7-ce87549547f8@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270302T153000Z
+DTEND:20270302T173000Z
+STATUS:CONFIRMED
+SUMMARY:Stitches
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts\, Workshops
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214951048
+END:VEVENT
+BEGIN:VEVENT
+UID:f288a8bc-9dd5-4c0c-a941-9c97b620ed3a@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270302T190000Z
+DTEND:20270302T210000Z
+STATUS:CONFIRMED
+SUMMARY:Creativi-TEA
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Arts & Crafts
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=204304423
+END:VEVENT
+BEGIN:VEVENT
+UID:993be0a3-2510-496d-949c-a5604e8b13bb@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270303T000000Z
+DTEND:20270303T013000Z
+STATUS:CONFIRMED
+SUMMARY:Prime Suspects: A Mystery Book Club
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Book Clubs
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=213481416
+END:VEVENT
+BEGIN:VEVENT
+UID:838fd23b-934e-4f10-93c1-534bff522387@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270303T233000Z
+DTEND:20270304T010000Z
+STATUS:CONFIRMED
+SUMMARY:Next Step: Writing Workshop
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Writing
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=200060887
+END:VEVENT
+BEGIN:VEVENT
+UID:19136431-6256-4f9a-8e7a-e82b6b3ca747@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270304T150000Z
+DTEND:20270304T154000Z
+STATUS:CONFIRMED
+SUMMARY:Preschool Family Storytime
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Early Literacy
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214417791
+END:VEVENT
+BEGIN:VEVENT
+UID:c866f386-9e1e-41c8-9144-d5228a474782@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270304T230000Z
+DTEND:20270305T010000Z
+STATUS:CONFIRMED
+SUMMARY:Plan with Me: Planner and Journal Craft Program
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214839023
+END:VEVENT
+BEGIN:VEVENT
+UID:b3331a0c-13c9-436d-8659-98042f1a4c57@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270305T170000Z
+DTEND:20270305T180000Z
+STATUS:CONFIRMED
+SUMMARY:First Friday Nature Book Group
+LOCATION:Scottsville Library | Albemarle County
+CATEGORIES:Book Clubs
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=212504067
+END:VEVENT
+END:VCALENDAR
