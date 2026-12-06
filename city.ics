@@ -873,6 +873,19 @@ URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=206838145
 END:VEVENT
 BEGIN:VEVENT
+UID:ee80ce47-2a0f-40a9-91a3-ffc0e797b426@charlottesville-community-calendar
+DTSTAMP:20261206T003353Z
+LAST-MODIFIED:20261206T003353Z
+SEQUENCE:0
+DTSTART:20261211T213000Z
+DTEND:20261212T003000Z
+STATUS:CONFIRMED
+SUMMARY:Date Night Drop-Off
+LOCATION:Virginia Discovery Museum | Charlottesville (city)
+CATEGORIES:Children & Families
+URL:https://www.vadm.org/date-night-drop-off#upcoming
+END:VEVENT
+BEGIN:VEVENT
 UID:587c187d-fda5-47f1-96e8-737d310ec0ae@charlottesville-community-calendar
 DTSTAMP:20261205T201416Z
 LAST-MODIFIED:20261205T201416Z
@@ -1554,6 +1567,19 @@ URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=205484719
 END:VEVENT
 BEGIN:VEVENT
+UID:abd14879-21fb-4909-b8ae-5cd1b56f7307@charlottesville-community-calendar
+DTSTAMP:20261206T003353Z
+LAST-MODIFIED:20261206T003353Z
+SEQUENCE:0
+DTSTART:20270104T140000Z
+DTEND:20270104T180000Z
+STATUS:CONFIRMED
+SUMMARY:Day-Off Camp: Movin’ & Groovin’
+LOCATION:Virginia Discovery Museum | Charlottesville (city)
+CATEGORIES:Children & Families
+URL:https://www.vadm.org/day-off-camps#upcoming
+END:VEVENT
+BEGIN:VEVENT
 UID:8c3bf939-f0f3-4623-b7a6-a155100e0173@charlottesville-community-calendar
 DTSTAMP:20261205T161443Z
 LAST-MODIFIED:20261205T161443Z
@@ -1867,6 +1893,19 @@ CATEGORIES:Movies
 URL:https://theparamount.net/event/misery/
 END:VEVENT
 BEGIN:VEVENT
+UID:53caf073-737b-42b6-861d-451cd2946298@charlottesville-community-calendar
+DTSTAMP:20261206T003353Z
+LAST-MODIFIED:20261206T003353Z
+SEQUENCE:0
+DTSTART:20270118T140000Z
+DTEND:20270118T180000Z
+STATUS:CONFIRMED
+SUMMARY:Day-Off Camp: Lego Legends
+LOCATION:Virginia Discovery Museum | Charlottesville (city)
+CATEGORIES:Children & Families
+URL:https://www.vadm.org/day-off-camps#upcoming
+END:VEVENT
+BEGIN:VEVENT
 UID:138dc0ca-aa21-4899-8c7f-5ac1388ccfc1@charlottesville-community-calendar
 DTSTAMP:20261205T161443Z
 LAST-MODIFIED:20261205T161443Z
@@ -1948,6 +1987,19 @@ LOCATION:Botanical Fare 421 E Main St\, Charlottesville VA 22902 | Charlott
 CATEGORIES:Book Clubs
 URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=193245539
+END:VEVENT
+BEGIN:VEVENT
+UID:447023f1-01f2-43ac-b941-75218e51f37f@charlottesville-community-calendar
+DTSTAMP:20261206T003353Z
+LAST-MODIFIED:20261206T003353Z
+SEQUENCE:0
+DTSTART:20270122T213000Z
+DTEND:20270123T003000Z
+STATUS:CONFIRMED
+SUMMARY:Date Night Drop-Off
+LOCATION:Virginia Discovery Museum | Charlottesville (city)
+CATEGORIES:Children & Families
+URL:https://www.vadm.org/date-night-drop-off#upcoming
 END:VEVENT
 BEGIN:VEVENT
 UID:cfd9617e-8730-425e-99fa-f682387cbba0@charlottesville-community-calendar
@@ -2159,6 +2211,19 @@ LOCATION:Central Library | Charlottesville (city)
 CATEGORIES:Arts & Crafts\, Games & Recreation
 URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=205484724
+END:VEVENT
+BEGIN:VEVENT
+UID:d51b7e81-d1b3-4846-975f-cb2876890ef0@charlottesville-community-calendar
+DTSTAMP:20261206T003353Z
+LAST-MODIFIED:20261206T003353Z
+SEQUENCE:0
+DTSTART:20270203T140000Z
+DTEND:20270203T180000Z
+STATUS:CONFIRMED
+SUMMARY:Day-Off Camp: Karate Kid
+LOCATION:Virginia Discovery Museum | Charlottesville (city)
+CATEGORIES:Children & Families
+URL:https://www.vadm.org/day-off-camps#upcoming
 END:VEVENT
 BEGIN:VEVENT
 UID:8b5757bd-151b-4fec-90ad-2d422fe4ee3f@charlottesville-community-calendar
@@ -2441,9 +2506,9 @@ URL:https://theparamount.net/event/eternal-sunshine-of-the-spotless-mind/
 END:VEVENT
 BEGIN:VEVENT
 UID:d9b1b538-1fb7-48b2-a341-123b6a990a23@charlottesville-community-calendar
-DTSTAMP:20261205T200025Z
-LAST-MODIFIED:20261205T200025Z
-SEQUENCE:0
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:1
 DTSTART:20270214T203000Z
 STATUS:CONFIRMED
 SUMMARY:Charlottesville Symphony at the University of Virginia Presents: Lo
@@ -2451,6 +2516,19 @@ SUMMARY:Charlottesville Symphony at the University of Virginia Presents: Lo
 LOCATION:The Paramount Theater | Charlottesville (city)
 CATEGORIES:Live Events
 URL:https://theparamount.net/event/cville-symphony-love-beethoven/
+END:VEVENT
+BEGIN:VEVENT
+UID:71778290-ede4-4861-b4fc-7892846c4c31@charlottesville-community-calendar
+DTSTAMP:20261206T003353Z
+LAST-MODIFIED:20261206T003353Z
+SEQUENCE:0
+DTSTART:20270215T140000Z
+DTEND:20270215T180000Z
+STATUS:CONFIRMED
+SUMMARY:Day-Off Camp: Snow Much Science
+LOCATION:Virginia Discovery Museum | Charlottesville (city)
+CATEGORIES:Children & Families
+URL:https://www.vadm.org/day-off-camps#upcoming
 END:VEVENT
 BEGIN:VEVENT
 UID:0b0de312-0dc8-48bd-8939-801baa328181@charlottesville-community-calendar

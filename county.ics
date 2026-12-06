@@ -241,6 +241,19 @@ URL:https://www.visitcharlottesville.org/events/eastwood-after-dark-pamela-
  ryder-mighty-fine-company/
 END:VEVENT
 BEGIN:VEVENT
+UID:7f80906d-594a-4d10-9edb-9f3ffbf1b134@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20261206T003000Z
+DTEND:20261206T020000Z
+STATUS:CONFIRMED
+SUMMARY:Family Holiday Concerts 2026
+LOCATION:Old Cabell Hall | Albemarle County
+CATEGORIES:Performance
+URL:https://music.virginia.edu/family-holiday-concerts-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:51ea9493-cb8a-4df1-aef8-382402e40f95@charlottesville-community-calendar
 DTSTAMP:20261205T201416Z
 LAST-MODIFIED:20261205T201416Z
@@ -397,6 +410,32 @@ URL:https://www.visitcharlottesville.org/events/santa-sundays-at-eastwood-f
  ree-santa-visits/
 END:VEVENT
 BEGIN:VEVENT
+UID:40020841-0eec-4c16-90ab-fc142b2b07d9@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20261206T190000Z
+DTEND:20261206T200000Z
+STATUS:CONFIRMED
+SUMMARY:Contemplative Capoeira
+LOCATION:Contemplative Commons | Albemarle County
+CATEGORIES:Student Activity
+URL:https://csc.virginia.edu/events/contemplative-capoeira
+END:VEVENT
+BEGIN:VEVENT
+UID:d0e4dc53-ed4c-4806-8a20-38c52414921e@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20261206T190000Z
+DTEND:20261206T200000Z
+STATUS:CONFIRMED
+SUMMARY:Sunday Soundbath
+LOCATION:Contemplative Commons | Albemarle County
+CATEGORIES:Student Activity
+URL:https://csc.virginia.edu/events/soundbath
+END:VEVENT
+BEGIN:VEVENT
 UID:8f4fb0ea-d5b7-4248-bcab-7bc9e77e0646@charlottesville-community-calendar
 DTSTAMP:20261205T161446Z
 LAST-MODIFIED:20261205T161446Z
@@ -407,6 +446,32 @@ SUMMARY:A Christmas Carol
 LOCATION:Main Stage Theatre\, V. Earl Dickinson Building | Albemarle County
 CATEGORIES:Fine Arts
 URL:https://www.pvcc.edu/fine-arts-and-performance/show/christmas-carol-0
+END:VEVENT
+BEGIN:VEVENT
+UID:8f99a645-cc46-46d8-b6c8-6dd8ef27e0e9@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20261206T203000Z
+DTEND:20261206T220000Z
+STATUS:CONFIRMED
+SUMMARY:Family Holiday Concerts 2026
+LOCATION:Old Cabell Hall | Albemarle County
+CATEGORIES:Performance
+URL:https://music.virginia.edu/family-holiday-concerts-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:1a867539-f3cb-4d3f-bb8d-a805ae7a81dd@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20261206T210000Z
+DTEND:20261206T220000Z
+STATUS:CONFIRMED
+SUMMARY:Ashtanga Yoga Drop-in Led Class
+LOCATION:Contemplative Commons | Albemarle County
+CATEGORIES:Student Activity
+URL:https://csc.virginia.edu/events/ashtanga-yoga-led-sunday
 END:VEVENT
 BEGIN:VEVENT
 UID:da73e1d2-3fa6-4690-949b-e2d9a4ea4949@charlottesville-community-calendar
@@ -437,6 +502,19 @@ URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=211876693
 END:VEVENT
 BEGIN:VEVENT
+UID:f714ed84-3124-4015-9a9e-5b994d5fa70e@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20261207T170000Z
+DTEND:20261207T172000Z
+STATUS:CONFIRMED
+SUMMARY:Midday Mindfulness
+LOCATION:Contemplative Commons | Albemarle County
+CATEGORIES:Student Activity
+URL:https://csc.virginia.edu/events/midday-mindfulness
+END:VEVENT
+BEGIN:VEVENT
 UID:cb0ccefa-3402-4a4f-b3da-a5dc39f7266a@charlottesville-community-calendar
 DTSTAMP:20261205T161443Z
 LAST-MODIFIED:20261205T161443Z
@@ -449,6 +527,19 @@ LOCATION:Scottsville Library | Albemarle County
 CATEGORIES:Arts & Crafts
 URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=203840759
+END:VEVENT
+BEGIN:VEVENT
+UID:0c383862-320d-485d-b765-15a07acfc6a9@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20261207T220000Z
+DTEND:20261207T233000Z
+STATUS:CONFIRMED
+SUMMARY:Active Series Yoga (Mondays)
+LOCATION:Contemplative Commons | Albemarle County
+CATEGORIES:Student Activity
+URL:https://csc.virginia.edu/events/active-series-yoga-mondays
 END:VEVENT
 BEGIN:VEVENT
 UID:1c95bd6b-585a-41a9-87b8-72b9e897e8fd@charlottesville-community-calendar
@@ -479,6 +570,20 @@ URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=214084312
 END:VEVENT
 BEGIN:VEVENT
+UID:898a9d96-79a4-4ffe-8ac8-b069342f4ae0@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20261207T220000Z
+DTEND:20261207T230000Z
+STATUS:CONFIRMED
+SUMMARY:Movement Mondays: The 360 Emergence: Conscious Dance and Embodiment
+  Practice
+LOCATION:Contemplative Commons | Albemarle County
+CATEGORIES:Student Activity
+URL:https://csc.virginia.edu/events/movement-mondays-360-emergence
+END:VEVENT
+BEGIN:VEVENT
 UID:8d9aa2f3-f615-4f94-b1ce-5ba2fb11c4a1@charlottesville-community-calendar
 DTSTAMP:20261205T161443Z
 LAST-MODIFIED:20261205T161443Z
@@ -491,6 +596,19 @@ LOCATION:Northside Library | Albemarle County
 CATEGORIES:Other
 URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=206640819
+END:VEVENT
+BEGIN:VEVENT
+UID:ffe15dad-922c-4a49-93c4-fb17614c77d4@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20261207T233000Z
+DTEND:20261208T003000Z
+STATUS:CONFIRMED
+SUMMARY:Ways of Attending: Movement and Embodiment Practice
+LOCATION:Contemplative Commons | Albemarle County
+CATEGORIES:Student Activity
+URL:https://csc.virginia.edu/events/ways-attending
 END:VEVENT
 BEGIN:VEVENT
 UID:cc864e4f-1f83-448a-aa08-1c3541f8ac63@charlottesville-community-calendar
@@ -634,6 +752,33 @@ URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=194922122
 END:VEVENT
 BEGIN:VEVENT
+UID:2eaae4de-450b-4d15-a4f1-419c17143e5e@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20261208T160000Z
+DTEND:20261208T170000Z
+STATUS:CONFIRMED
+SUMMARY:Executive power and the Constitution
+LOCATION:Miller Center | Albemarle County
+CATEGORIES:Special Event
+URL:https://www.virginia.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3
+ D210315343
+END:VEVENT
+BEGIN:VEVENT
+UID:044c7f79-481f-4e08-9564-fd449f7f3421@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20261208T170000Z
+DTEND:20261208T172000Z
+STATUS:CONFIRMED
+SUMMARY:Midday Mindfulness
+LOCATION:Contemplative Commons | Albemarle County
+CATEGORIES:Student Activity
+URL:https://csc.virginia.edu/events/midday-mindfulness
+END:VEVENT
+BEGIN:VEVENT
 UID:cbcf9e32-5041-4450-a9b2-322dca7f76b1@charlottesville-community-calendar
 DTSTAMP:20261205T161443Z
 LAST-MODIFIED:20261205T161443Z
@@ -646,6 +791,19 @@ LOCATION:Crozet Library | Albemarle County
 CATEGORIES:Other
 URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=205756302
+END:VEVENT
+BEGIN:VEVENT
+UID:7c683b13-1a93-4f1e-b5a0-14f376728848@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20261208T223000Z
+DTEND:20261208T233000Z
+STATUS:CONFIRMED
+SUMMARY:Yoga for Resilience
+LOCATION:Contemplative Commons | Albemarle County
+CATEGORIES:Student Activity
+URL:https://csc.virginia.edu/events/yoga-resilience
 END:VEVENT
 BEGIN:VEVENT
 UID:d07b0ff9-b1be-480d-9ef0-ec8e52fa6150@charlottesville-community-calendar
@@ -790,6 +948,19 @@ URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=212900589
 END:VEVENT
 BEGIN:VEVENT
+UID:8cf98ba2-d396-4bc8-9b87-5d2df5a5402d@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20261209T170000Z
+DTEND:20261209T172000Z
+STATUS:CONFIRMED
+SUMMARY:Midday Mindfulness
+LOCATION:Contemplative Commons | Albemarle County
+CATEGORIES:Student Activity
+URL:https://csc.virginia.edu/events/midday-mindfulness
+END:VEVENT
+BEGIN:VEVENT
 UID:66067e99-b25b-48f4-9a18-3490ddd2870c@charlottesville-community-calendar
 DTSTAMP:20261205T161443Z
 LAST-MODIFIED:20261205T161443Z
@@ -802,6 +973,32 @@ LOCATION:Northside Library | Albemarle County
 CATEGORIES:Book Clubs
 URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=204579292
+END:VEVENT
+BEGIN:VEVENT
+UID:508b9032-0bc2-4573-8b68-5510c8ffc143@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20261209T221500Z
+DTEND:20261209T233000Z
+STATUS:CONFIRMED
+SUMMARY:Introduction to Iyengar Yoga: The Art of Inner and Outer Alignment
+LOCATION:Contemplative Commons | Albemarle County
+CATEGORIES:Student Activity\, Workshop
+URL:https://csc.virginia.edu/events/introduction-iyengar-yoga
+END:VEVENT
+BEGIN:VEVENT
+UID:3a8a82b6-d5ad-4edc-a28d-476966c5b27c@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20261210T003000Z
+DTEND:20261210T020000Z
+STATUS:CONFIRMED
+SUMMARY:59th Annual University of Virginia Messiah Sing-In
+LOCATION:Old Cabell Hall | Albemarle County
+CATEGORIES:Performance
+URL:https://music.virginia.edu/59th-annual-university-virginia-messiah-sing
 END:VEVENT
 BEGIN:VEVENT
 UID:af65db19-bdae-4eb1-9a32-9c86340a61f2@charlottesville-community-calendar
@@ -929,6 +1126,19 @@ LOCATION:Northside Library | Albemarle County
 CATEGORIES:Early Literacy
 URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=212493588
+END:VEVENT
+BEGIN:VEVENT
+UID:d8012f96-94c4-4d1b-934e-a6c276c42cad@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20261210T170000Z
+DTEND:20261210T172000Z
+STATUS:CONFIRMED
+SUMMARY:Midday Mindfulness
+LOCATION:Contemplative Commons | Albemarle County
+CATEGORIES:Student Activity
+URL:https://csc.virginia.edu/events/midday-mindfulness
 END:VEVENT
 BEGIN:VEVENT
 UID:86624598-2647-4a25-9a25-6e5f7b56cb32@charlottesville-community-calendar
@@ -1086,6 +1296,74 @@ URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=206637629
 END:VEVENT
 BEGIN:VEVENT
+UID:72082552-22b8-4e4a-93ea-e7dc1a1340d6@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20261211T170000Z
+DTEND:20261211T172000Z
+STATUS:CONFIRMED
+SUMMARY:Midday Mindfulness
+LOCATION:Contemplative Commons | Albemarle County
+CATEGORIES:Student Activity
+URL:https://csc.virginia.edu/events/midday-mindfulness
+END:VEVENT
+BEGIN:VEVENT
+UID:3bde0b88-b52d-4cb7-a4df-57ad6150f8a4@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20261211T180000Z
+DTEND:20261211T190000Z
+STATUS:CONFIRMED
+SUMMARY:Sound Bath (Friday Rest Fest)
+LOCATION:Contemplative Commons | Albemarle County
+CATEGORIES:Student Activity
+URL:https://www.virginia.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3
+ D206909383
+END:VEVENT
+BEGIN:VEVENT
+UID:eb887b00-6be8-4328-9fe8-01a3d32ab83b@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20261211T193000Z
+DTEND:20261211T213000Z
+STATUS:CONFIRMED
+SUMMARY:T'ai Chi & Qi Gong (Friday Rest Fest)
+LOCATION:Contemplative Commons | Albemarle County
+CATEGORIES:Student Activity
+URL:https://www.virginia.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3
+ D206909402
+END:VEVENT
+BEGIN:VEVENT
+UID:7019c65c-d3dd-445a-9656-31f6f3969b17@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20261211T200000Z
+DTEND:20261211T213000Z
+STATUS:CONFIRMED
+SUMMARY:Step Away and Recharge: A 90-Minute Nature Retreat
+LOCATION:Contemplative Commons | Albemarle County
+CATEGORIES:Special Event
+URL:https://www.csc.virginia.edu/events/step-away-and-recharge
+END:VEVENT
+BEGIN:VEVENT
+UID:c3a2f2fb-e646-404e-906b-5dfff0c00d1b@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20261211T200000Z
+DTEND:20261211T210000Z
+STATUS:CONFIRMED
+SUMMARY:Yoga (Friday Rest Fest)
+LOCATION:Contemplative Commons | Albemarle County
+CATEGORIES:Student Activity
+URL:https://www.virginia.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3
+ D206909423
+END:VEVENT
+BEGIN:VEVENT
 UID:5293c9a9-2d43-47a0-8e19-61d3fb22b558@charlottesville-community-calendar
 DTSTAMP:20261205T201416Z
 LAST-MODIFIED:20261205T201416Z
@@ -1237,6 +1515,19 @@ LOCATION:Crozet Library | Albemarle County
 CATEGORIES:Other
 URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=205756275
+END:VEVENT
+BEGIN:VEVENT
+UID:59ce9b44-894b-43d7-81e7-2a2f450935d5@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20261213T190000Z
+DTEND:20261213T200000Z
+STATUS:CONFIRMED
+SUMMARY:Sunday Soundbath
+LOCATION:Contemplative Commons | Albemarle County
+CATEGORIES:Student Activity
+URL:https://csc.virginia.edu/events/soundbath
 END:VEVENT
 BEGIN:VEVENT
 UID:db3eabed-2250-4035-8634-8dfbc189b993@charlottesville-community-calendar
@@ -1421,6 +1712,20 @@ URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=206576746
 END:VEVENT
 BEGIN:VEVENT
+UID:87f9930f-8d0b-44ec-87c5-b7a68c7eaff7@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20261217T003000Z
+DTEND:20261217T040000Z
+STATUS:CONFIRMED
+SUMMARY:Trans-Siberian Orchestra - The Ghosts Of Christmas Eve: The Best Of
+  TSO And More
+LOCATION:John Paul Jones Arena | Albemarle County
+CATEGORIES:Performance
+URL:https://www.johnpauljonesarena.com/events/2026/tso-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:ca4db6ed-c8c0-4b05-99c0-6c2c5cef7bc9@charlottesville-community-calendar
 DTSTAMP:20261205T161443Z
 LAST-MODIFIED:20261205T161443Z
@@ -1519,6 +1824,20 @@ URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=211900555
 END:VEVENT
 BEGIN:VEVENT
+UID:9f314487-dbce-4291-9bd3-ede3f56bbbcb@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20261218T180000Z
+DTEND:20261218T190000Z
+STATUS:CONFIRMED
+SUMMARY:Sound Bath (Friday Rest Fest)
+LOCATION:Contemplative Commons | Albemarle County
+CATEGORIES:Student Activity
+URL:https://www.virginia.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3
+ D206909384
+END:VEVENT
+BEGIN:VEVENT
 UID:9e01aac5-2654-4d78-b397-f059e25556b8@charlottesville-community-calendar
 DTSTAMP:20261205T161443Z
 LAST-MODIFIED:20261205T161443Z
@@ -1545,6 +1864,34 @@ LOCATION:Northside Library | Albemarle County
 CATEGORIES:Games & Recreation
 URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=207293801
+END:VEVENT
+BEGIN:VEVENT
+UID:2b75f16a-e5e2-4537-8de6-1d4a4b443d5c@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20261218T193000Z
+DTEND:20261218T213000Z
+STATUS:CONFIRMED
+SUMMARY:T'ai Chi & Qi Gong (Friday Rest Fest)
+LOCATION:Contemplative Commons | Albemarle County
+CATEGORIES:Student Activity
+URL:https://www.virginia.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3
+ D206909403
+END:VEVENT
+BEGIN:VEVENT
+UID:9814f183-f653-4094-a35d-1dda83982731@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20261218T200000Z
+DTEND:20261218T210000Z
+STATUS:CONFIRMED
+SUMMARY:Yoga (Friday Rest Fest)
+LOCATION:Contemplative Commons | Albemarle County
+CATEGORIES:Student Activity
+URL:https://www.virginia.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3
+ D206909424
 END:VEVENT
 BEGIN:VEVENT
 UID:fee1e859-7717-4ff0-aa36-237996d1df88@charlottesville-community-calendar
@@ -2524,6 +2871,20 @@ URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=214417786
 END:VEVENT
 BEGIN:VEVENT
+UID:c820c91a-4343-41a8-84a9-517f3bc2fbd4@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20270128T160000Z
+DTEND:20270128T170000Z
+STATUS:CONFIRMED
+SUMMARY:U.S.-Iran relations: What comes next
+LOCATION:Miller Center | Albemarle County
+CATEGORIES:Special Event
+URL:https://www.virginia.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3
+ D215006154
+END:VEVENT
+BEGIN:VEVENT
 UID:1c9486d0-fc28-4d76-97c7-b1adedd6850e@charlottesville-community-calendar
 DTSTAMP:20261205T161443Z
 LAST-MODIFIED:20261205T161443Z
@@ -2734,6 +3095,19 @@ URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=211883231
 END:VEVENT
 BEGIN:VEVENT
+UID:fa7b86aa-463e-4d6f-a1fa-76e752a503ee@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20270207T003000Z
+DTEND:20270207T020000Z
+STATUS:CONFIRMED
+SUMMARY:Faculty Artist Series: Daniel Sender\, violin
+LOCATION:Old Cabell Hall | Albemarle County
+CATEGORIES:Performance
+URL:https://music.virginia.edu/faculty-artist-series-daniel-sender-violin
+END:VEVENT
+BEGIN:VEVENT
 UID:2c54c142-9009-42ae-8930-8ce01d0a0682@charlottesville-community-calendar
 DTSTAMP:20261205T161443Z
 LAST-MODIFIED:20261205T161443Z
@@ -2829,6 +3203,20 @@ LOCATION:Crozet Library | Albemarle County
 CATEGORIES:Early Literacy
 URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=214364320
+END:VEVENT
+BEGIN:VEVENT
+UID:5ba14b88-28e1-4c6c-9849-3d3f4423bc1c@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20270214T003000Z
+DTEND:20270214T020000Z
+STATUS:CONFIRMED
+SUMMARY:Charlottesville Symphony Masterworks: Love\, Beethoven - Saturday
+LOCATION:Old Cabell Hall | Albemarle County
+CATEGORIES:Performance
+URL:https://music.virginia.edu/charlottesville-symphony-masterworks-love-be
+ ethoven-saturday
 END:VEVENT
 BEGIN:VEVENT
 UID:3db18eed-a573-4e53-b30c-4c0add3218b3@charlottesville-community-calendar
@@ -2968,6 +3356,19 @@ LOCATION:Crozet Library | Albemarle County
 CATEGORIES:Other
 URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=214895197
+END:VEVENT
+BEGIN:VEVENT
+UID:47788ed5-b7a0-45ae-9468-adaf51e0333d@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20270221T003000Z
+DTEND:20270221T020000Z
+STATUS:CONFIRMED
+SUMMARY:Faculty Artist Series: Bartok Sonata
+LOCATION:Old Cabell Hall | Albemarle County
+CATEGORIES:Performance
+URL:https://music.virginia.edu/faculty-artist-series-bartok-sonata
 END:VEVENT
 BEGIN:VEVENT
 UID:c3039b0b-8431-4b07-9013-98ca83960d65@charlottesville-community-calendar
@@ -3190,6 +3591,20 @@ LOCATION:Northside Library | Albemarle County
 CATEGORIES:Book Clubs
 URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=213481416
+END:VEVENT
+BEGIN:VEVENT
+UID:f34f6404-bb3d-43e4-ad05-ec057fdf317e@charlottesville-community-calendar
+DTSTAMP:20261206T003332Z
+LAST-MODIFIED:20261206T003332Z
+SEQUENCE:0
+DTSTART:20270303T003000Z
+DTEND:20270303T030000Z
+STATUS:CONFIRMED
+SUMMARY:Dancing With The Stars: LIVE! – 2027 Tour
+LOCATION:John Paul Jones Arena | Albemarle County
+CATEGORIES:Performance\, Special Event
+URL:https://www.virginia.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3
+ D213403945
 END:VEVENT
 BEGIN:VEVENT
 UID:838fd23b-934e-4f10-93c1-534bff522387@charlottesville-community-calendar
