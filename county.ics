@@ -33,578 +33,6 @@ URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=193605563
 END:VEVENT
 BEGIN:VEVENT
-UID:af1da80d-4ed5-41c7-ad46-f015d2eb9a82@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-STATUS:CONFIRMED
-SUMMARY:Chill Out Corner
-LOCATION:Northside Library | Albemarle County
-CATEGORIES:Arts & Crafts\, Other
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=211876694
-END:VEVENT
-BEGIN:VEVENT
-UID:18f38548-da51-40e5-a1de-30632dbab33e@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261208T140000Z
-DTEND:20261208T210000Z
-STATUS:CONFIRMED
-SUMMARY:Free Tuesday Nature Journal Day
-LOCATION:Montfair Resort Farm | Albemarle County
-CATEGORIES:Active Recreation & Wellness
-URL:https://www.visitcharlottesville.org/events/free-tuesday-nature-journal
- -day/
-END:VEVENT
-BEGIN:VEVENT
-UID:1db31629-059f-4a1e-b3d4-2ca6154cae75@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261208T150000Z
-DTEND:20261208T220000Z
-STATUS:CONFIRMED
-SUMMARY:Collection and Translation: Thomas Jefferson in Southern France
-LOCATION:The Fralin Museum of Art | Albemarle County
-CATEGORIES:Art Galleries & Art Museums
-URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-collectio
- n-and-translation-thomas-jefferson-southern-france
-END:VEVENT
-BEGIN:VEVENT
-UID:3abf9901-6d3b-41c3-8b16-705f47f81188@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261208T150000Z
-DTEND:20261208T220000Z
-STATUS:CONFIRMED
-SUMMARY:Georges Adéagbo and the Legacies of Independence
-LOCATION:The Fralin Museum of Art | Albemarle County
-CATEGORIES:Art Galleries & Art Museums
-URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-georges-a
- deagbo-and-legacies-independence
-END:VEVENT
-BEGIN:VEVENT
-UID:7ac6e3c9-6cb6-44b4-96d5-f180b7bf0f91@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261208T150000Z
-DTEND:20261208T220000Z
-STATUS:CONFIRMED
-SUMMARY:Independent Ideas\, with a focus on Narcissa Chisholm Owen
-LOCATION:The Fralin Museum of Art | Albemarle County
-CATEGORIES:Art Galleries & Art Museums
-URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-independe
- nt-reflections-focus-narcissa-chisholm-owen
-END:VEVENT
-BEGIN:VEVENT
-UID:5cca8862-1129-41ab-919c-3c1d0b0ac344@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261208T150000Z
-DTEND:20261208T220000Z
-STATUS:CONFIRMED
-SUMMARY:Sky Hopinka: Mnemonics of Shape and Reason
-LOCATION:The Fralin Museum of Art | Albemarle County
-CATEGORIES:Art Galleries & Art Museums
-URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-sky-hopin
- ka-mnemonics-shape-and-reason
-END:VEVENT
-BEGIN:VEVENT
-UID:15a95e94-be26-48b5-8940-d2d3f7c94db3@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261208T150000Z
-DTEND:20261208T220000Z
-STATUS:CONFIRMED
-SUMMARY:What Was Built\, What Was Born: Labor\, Land\, & the Body in 20th-C
- entury American Art
-LOCATION:The Fralin Museum of Art | Albemarle County
-CATEGORIES:Art Galleries & Art Museums
-URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-what-was-
- built-what-was-born-labor-land-body-20th-century-american-art
-END:VEVENT
-BEGIN:VEVENT
-UID:ee61487c-2171-4554-bf3a-8a7cde776bea@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261208T153000Z
-DTEND:20261208T163000Z
-STATUS:CONFIRMED
-SUMMARY:English Conversation Circle
-LOCATION:An In-person & Virtual\, Northside Library | Albemarle County
-CATEGORIES:Other
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=204275939
-END:VEVENT
-BEGIN:VEVENT
-UID:fb0d9e7e-bb4b-4e73-bb65-ff141570252f@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261208T153000Z
-DTEND:20261208T173000Z
-STATUS:CONFIRMED
-SUMMARY:Stitches
-LOCATION:Northside Library | Albemarle County
-CATEGORIES:Arts & Crafts\, Workshops
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=194922122
-END:VEVENT
-BEGIN:VEVENT
-UID:2eaae4de-450b-4d15-a4f1-419c17143e5e@charlottesville-community-calendar
-DTSTAMP:20261206T003332Z
-LAST-MODIFIED:20261206T003332Z
-SEQUENCE:0
-DTSTART:20261208T160000Z
-DTEND:20261208T170000Z
-STATUS:CONFIRMED
-SUMMARY:Executive power and the Constitution
-LOCATION:Miller Center | Albemarle County
-CATEGORIES:Special Event
-URL:https://www.virginia.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3
- D210315343
-END:VEVENT
-BEGIN:VEVENT
-UID:044c7f79-481f-4e08-9564-fd449f7f3421@charlottesville-community-calendar
-DTSTAMP:20261206T003332Z
-LAST-MODIFIED:20261206T003332Z
-SEQUENCE:0
-DTSTART:20261208T170000Z
-DTEND:20261208T172000Z
-STATUS:CONFIRMED
-SUMMARY:Midday Mindfulness
-LOCATION:Contemplative Commons | Albemarle County
-CATEGORIES:Student Activity
-URL:https://csc.virginia.edu/events/midday-mindfulness
-END:VEVENT
-BEGIN:VEVENT
-UID:cbcf9e32-5041-4450-a9b2-322dca7f76b1@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261208T210000Z
-DTEND:20261208T220000Z
-STATUS:CONFIRMED
-SUMMARY:Paws to Read with Piper
-LOCATION:Crozet Library | Albemarle County
-CATEGORIES:Other
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=205756302
-END:VEVENT
-BEGIN:VEVENT
-UID:7c683b13-1a93-4f1e-b5a0-14f376728848@charlottesville-community-calendar
-DTSTAMP:20261206T003332Z
-LAST-MODIFIED:20261206T003332Z
-SEQUENCE:0
-DTSTART:20261208T223000Z
-DTEND:20261208T233000Z
-STATUS:CONFIRMED
-SUMMARY:Yoga for Resilience
-LOCATION:Contemplative Commons | Albemarle County
-CATEGORIES:Student Activity
-URL:https://csc.virginia.edu/events/yoga-resilience
-END:VEVENT
-BEGIN:VEVENT
-UID:d07b0ff9-b1be-480d-9ef0-ec8e52fa6150@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261208T230000Z
-DTEND:20261209T003000Z
-STATUS:CONFIRMED
-SUMMARY:Pursuits of Knowledge: Dr. Richard Bell on “The American Revoluti
- on and the Fate of the World”
-LOCATION:Thomas Jefferson's Monticello | Albemarle County
-CATEGORIES:History & Heritage
-URL:https://www.visitcharlottesville.org/events/pursuits-of-knowledge-dr-ri
- chard-bell-on-the-american-revolution-and-the-fate-of-the-world/
-END:VEVENT
-BEGIN:VEVENT
-UID:65b0bf00-e0f0-41c5-b9fe-ad442c99389a@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261208T233000Z
-DTEND:20261209T003000Z
-STATUS:CONFIRMED
-SUMMARY:Teen Advisory Board
-LOCATION:Crozet Library | Albemarle County
-CATEGORIES:Other
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=194753349
-END:VEVENT
-BEGIN:VEVENT
-UID:d6d65c43-c542-4360-926c-d0e6ae723947@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-STATUS:CONFIRMED
-SUMMARY:Chill Out Corner
-LOCATION:Northside Library | Albemarle County
-CATEGORIES:Arts & Crafts\, Other
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=211876695
-END:VEVENT
-BEGIN:VEVENT
-UID:9378e7c5-45ff-49bc-923c-6be37e2095d9@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261209T140000Z
-DTEND:20261209T210000Z
-STATUS:CONFIRMED
-SUMMARY:Free Fishing Wednesdays at Montfair
-LOCATION:Montfair Resort Farm | Albemarle County
-CATEGORIES:Active Recreation & Wellness
-URL:https://montfairresortfarm.com/event/free-fishing-wednesdays-at-montfai
- r
-END:VEVENT
-BEGIN:VEVENT
-UID:64c6d79a-afe3-45c4-9cbc-54c863dfec0f@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261209T150000Z
-DTEND:20261209T220000Z
-STATUS:CONFIRMED
-SUMMARY:Collection and Translation: Thomas Jefferson in Southern France
-LOCATION:The Fralin Museum of Art | Albemarle County
-CATEGORIES:Art Galleries & Art Museums
-URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-collectio
- n-and-translation-thomas-jefferson-southern-france
-END:VEVENT
-BEGIN:VEVENT
-UID:eadb964c-b364-4c9e-ac08-ca48b57dd70d@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261209T150000Z
-DTEND:20261209T220000Z
-STATUS:CONFIRMED
-SUMMARY:Georges Adéagbo and the Legacies of Independence
-LOCATION:The Fralin Museum of Art | Albemarle County
-CATEGORIES:Art Galleries & Art Museums
-URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-georges-a
- deagbo-and-legacies-independence
-END:VEVENT
-BEGIN:VEVENT
-UID:cbe7d2d0-901d-4d73-9db5-ef4568a81e1b@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261209T150000Z
-DTEND:20261209T220000Z
-STATUS:CONFIRMED
-SUMMARY:Independent Ideas\, with a focus on Narcissa Chisholm Owen
-LOCATION:The Fralin Museum of Art | Albemarle County
-CATEGORIES:Art Galleries & Art Museums
-URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-independe
- nt-reflections-focus-narcissa-chisholm-owen
-END:VEVENT
-BEGIN:VEVENT
-UID:cefc7193-459c-4dc9-8633-dcf0a3d95fcf@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261209T150000Z
-DTEND:20261209T220000Z
-STATUS:CONFIRMED
-SUMMARY:Sky Hopinka: Mnemonics of Shape and Reason
-LOCATION:The Fralin Museum of Art | Albemarle County
-CATEGORIES:Art Galleries & Art Museums
-URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-sky-hopin
- ka-mnemonics-shape-and-reason
-END:VEVENT
-BEGIN:VEVENT
-UID:9369039e-3458-4e72-b034-4173b8d62e42@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261209T150000Z
-DTEND:20261209T220000Z
-STATUS:CONFIRMED
-SUMMARY:What Was Built\, What Was Born: Labor\, Land\, & the Body in 20th-C
- entury American Art
-LOCATION:The Fralin Museum of Art | Albemarle County
-CATEGORIES:Art Galleries & Art Museums
-URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-what-was-
- built-what-was-born-labor-land-body-20th-century-american-art
-END:VEVENT
-BEGIN:VEVENT
-UID:353100df-f3ec-494f-9822-31d43291c477@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261209T151500Z
-DTEND:20261209T154500Z
-STATUS:CONFIRMED
-SUMMARY:Winter Family Storytime
-LOCATION:Northside Library | Albemarle County
-CATEGORIES:Early Literacy
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=212900589
-END:VEVENT
-BEGIN:VEVENT
-UID:8cf98ba2-d396-4bc8-9b87-5d2df5a5402d@charlottesville-community-calendar
-DTSTAMP:20261206T003332Z
-LAST-MODIFIED:20261206T003332Z
-SEQUENCE:0
-DTSTART:20261209T170000Z
-DTEND:20261209T172000Z
-STATUS:CONFIRMED
-SUMMARY:Midday Mindfulness
-LOCATION:Contemplative Commons | Albemarle County
-CATEGORIES:Student Activity
-URL:https://csc.virginia.edu/events/midday-mindfulness
-END:VEVENT
-BEGIN:VEVENT
-UID:66067e99-b25b-48f4-9a18-3490ddd2870c@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261209T180000Z
-DTEND:20261209T193000Z
-STATUS:CONFIRMED
-SUMMARY:Book Talk
-LOCATION:Northside Library | Albemarle County
-CATEGORIES:Book Clubs
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=204579292
-END:VEVENT
-BEGIN:VEVENT
-UID:508b9032-0bc2-4573-8b68-5510c8ffc143@charlottesville-community-calendar
-DTSTAMP:20261206T003332Z
-LAST-MODIFIED:20261206T003332Z
-SEQUENCE:0
-DTSTART:20261209T221500Z
-DTEND:20261209T233000Z
-STATUS:CONFIRMED
-SUMMARY:Introduction to Iyengar Yoga: The Art of Inner and Outer Alignment
-LOCATION:Contemplative Commons | Albemarle County
-CATEGORIES:Student Activity\, Workshop
-URL:https://csc.virginia.edu/events/introduction-iyengar-yoga
-END:VEVENT
-BEGIN:VEVENT
-UID:3a8a82b6-d5ad-4edc-a28d-476966c5b27c@charlottesville-community-calendar
-DTSTAMP:20261206T003332Z
-LAST-MODIFIED:20261206T003332Z
-SEQUENCE:0
-DTSTART:20261210T003000Z
-DTEND:20261210T020000Z
-STATUS:CONFIRMED
-SUMMARY:59th Annual University of Virginia Messiah Sing-In
-LOCATION:Old Cabell Hall | Albemarle County
-CATEGORIES:Performance
-URL:https://music.virginia.edu/59th-annual-university-virginia-messiah-sing
-END:VEVENT
-BEGIN:VEVENT
-UID:af65db19-bdae-4eb1-9a32-9c86340a61f2@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-STATUS:CONFIRMED
-SUMMARY:Chill Out Corner
-LOCATION:Northside Library | Albemarle County
-CATEGORIES:Arts & Crafts\, Other
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=211876696
-END:VEVENT
-BEGIN:VEVENT
-UID:b8bb3b16-f442-4972-8389-eb688afd5106@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261210T150000Z
-DTEND:20261210T220000Z
-STATUS:CONFIRMED
-SUMMARY:Collection and Translation: Thomas Jefferson in Southern France
-LOCATION:The Fralin Museum of Art | Albemarle County
-CATEGORIES:Art Galleries & Art Museums
-URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-collectio
- n-and-translation-thomas-jefferson-southern-france
-END:VEVENT
-BEGIN:VEVENT
-UID:57016eb6-0332-44d1-bd31-2d1dea6c033e@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261210T150000Z
-DTEND:20261210T220000Z
-STATUS:CONFIRMED
-SUMMARY:Georges Adéagbo and the Legacies of Independence
-LOCATION:The Fralin Museum of Art | Albemarle County
-CATEGORIES:Art Galleries & Art Museums
-URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-georges-a
- deagbo-and-legacies-independence
-END:VEVENT
-BEGIN:VEVENT
-UID:50706bfc-7375-4c47-b671-79e227db630c@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261210T150000Z
-DTEND:20261210T220000Z
-STATUS:CONFIRMED
-SUMMARY:Independent Ideas\, with a focus on Narcissa Chisholm Owen
-LOCATION:The Fralin Museum of Art | Albemarle County
-CATEGORIES:Art Galleries & Art Museums
-URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-independe
- nt-reflections-focus-narcissa-chisholm-owen
-END:VEVENT
-BEGIN:VEVENT
-UID:5ed49622-13f0-4ee7-a2c6-0b3ff4e3d9e6@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261210T150000Z
-DTEND:20261210T153000Z
-STATUS:CONFIRMED
-SUMMARY:Preschool Family Storytime
-LOCATION:Crozet Library | Albemarle County
-CATEGORIES:Early Literacy
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=212413828
-END:VEVENT
-BEGIN:VEVENT
-UID:b2227d0f-4c07-4625-8ea3-e2aaed8c6932@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261210T150000Z
-DTEND:20261210T220000Z
-STATUS:CONFIRMED
-SUMMARY:Sky Hopinka: Mnemonics of Shape and Reason
-LOCATION:The Fralin Museum of Art | Albemarle County
-CATEGORIES:Art Galleries & Art Museums
-URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-sky-hopin
- ka-mnemonics-shape-and-reason
-END:VEVENT
-BEGIN:VEVENT
-UID:842c9a1b-f572-479d-91d2-a00ccee2597a@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261210T150000Z
-DTEND:20261210T220000Z
-STATUS:CONFIRMED
-SUMMARY:What Was Built\, What Was Born: Labor\, Land\, & the Body in 20th-C
- entury American Art
-LOCATION:The Fralin Museum of Art | Albemarle County
-CATEGORIES:Art Galleries & Art Museums
-URL:https://uvafralinartmuseum.virginia.edu/exhibitions/opens-829-what-was-
- built-what-was-born-labor-land-body-20th-century-american-art
-END:VEVENT
-BEGIN:VEVENT
-UID:36bdf485-0a8f-4852-bb4b-b3dcbec2bfbe@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261210T151500Z
-DTEND:20261210T154500Z
-STATUS:CONFIRMED
-SUMMARY:Winter Family Storytime
-LOCATION:Northside Library | Albemarle County
-CATEGORIES:Early Literacy
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=212900596
-END:VEVENT
-BEGIN:VEVENT
-UID:684f3c30-3178-4a4a-bbed-558ab80f5d17@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261210T161500Z
-DTEND:20261210T163500Z
-STATUS:CONFIRMED
-SUMMARY:Babies & Books
-LOCATION:Northside Library | Albemarle County
-CATEGORIES:Early Literacy
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=212493588
-END:VEVENT
-BEGIN:VEVENT
-UID:d8012f96-94c4-4d1b-934e-a6c276c42cad@charlottesville-community-calendar
-DTSTAMP:20261206T003332Z
-LAST-MODIFIED:20261206T003332Z
-SEQUENCE:0
-DTSTART:20261210T170000Z
-DTEND:20261210T172000Z
-STATUS:CONFIRMED
-SUMMARY:Midday Mindfulness
-LOCATION:Contemplative Commons | Albemarle County
-CATEGORIES:Student Activity
-URL:https://csc.virginia.edu/events/midday-mindfulness
-END:VEVENT
-BEGIN:VEVENT
-UID:86624598-2647-4a25-9a25-6e5f7b56cb32@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261210T183000Z
-DTEND:20261210T193000Z
-STATUS:CONFIRMED
-SUMMARY:Emily Dickinson's 196th Birthday Celebration
-LOCATION:Northside Library | Albemarle County
-CATEGORIES:Authors & Speakers
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=214086923
-END:VEVENT
-BEGIN:VEVENT
-UID:3c1fa4c8-b769-498e-8f53-a709cc29c505@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261210T220000Z
-DTEND:20261211T010000Z
-STATUS:CONFIRMED
-SUMMARY:Thursday Evening Holiday Series
-LOCATION:Carter Mountain Orchard | Albemarle County
-CATEGORIES:Farms\, Orchards & Gardens
-URL:https://chilesfamilyorchards.com/calendar/thursday-evening-holiday-seri
- es-2025/?occurrence=2025-12-04
-END:VEVENT
-BEGIN:VEVENT
-UID:9574f2d3-b94c-4ea5-82cd-d9e104941087@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261210T230000Z
-DTEND:20261211T010000Z
-STATUS:CONFIRMED
-SUMMARY:Craft Extravaganza
-LOCATION:Northside Library | Albemarle County
-CATEGORIES:Arts & Crafts
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=212488828
-END:VEVENT
-BEGIN:VEVENT
-UID:a3e03ecc-c2ba-4362-99b0-336ec92223ce@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261210T230000Z
-DTEND:20261211T010000Z
-STATUS:CONFIRMED
-SUMMARY:Music Bingo: Holiday Edition at Eastwood
-LOCATION:Eastwood Farm and Winery | Albemarle County
-CATEGORIES:Family Fun
-URL:https://www.visitcharlottesville.org/events/music-bingo-holiday-edition
- -at-eastwood/
-END:VEVENT
-BEGIN:VEVENT
 UID:5128ebca-3baa-475a-8812-9668f005c65c@charlottesville-community-calendar
 DTSTAMP:20261205T161443Z
 LAST-MODIFIED:20261205T161443Z
@@ -704,47 +132,6 @@ URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=206637629
 END:VEVENT
 BEGIN:VEVENT
-UID:72082552-22b8-4e4a-93ea-e7dc1a1340d6@charlottesville-community-calendar
-DTSTAMP:20261206T003332Z
-LAST-MODIFIED:20261206T003332Z
-SEQUENCE:0
-DTSTART:20261211T170000Z
-DTEND:20261211T172000Z
-STATUS:CONFIRMED
-SUMMARY:Midday Mindfulness
-LOCATION:Contemplative Commons | Albemarle County
-CATEGORIES:Student Activity
-URL:https://csc.virginia.edu/events/midday-mindfulness
-END:VEVENT
-BEGIN:VEVENT
-UID:3bde0b88-b52d-4cb7-a4df-57ad6150f8a4@charlottesville-community-calendar
-DTSTAMP:20261206T003332Z
-LAST-MODIFIED:20261206T003332Z
-SEQUENCE:0
-DTSTART:20261211T180000Z
-DTEND:20261211T190000Z
-STATUS:CONFIRMED
-SUMMARY:Sound Bath (Friday Rest Fest)
-LOCATION:Contemplative Commons | Albemarle County
-CATEGORIES:Student Activity
-URL:https://www.virginia.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3
- D206909383
-END:VEVENT
-BEGIN:VEVENT
-UID:eb887b00-6be8-4328-9fe8-01a3d32ab83b@charlottesville-community-calendar
-DTSTAMP:20261206T003332Z
-LAST-MODIFIED:20261206T003332Z
-SEQUENCE:0
-DTSTART:20261211T193000Z
-DTEND:20261211T213000Z
-STATUS:CONFIRMED
-SUMMARY:T'ai Chi & Qi Gong (Friday Rest Fest)
-LOCATION:Contemplative Commons | Albemarle County
-CATEGORIES:Student Activity
-URL:https://www.virginia.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3
- D206909402
-END:VEVENT
-BEGIN:VEVENT
 UID:7019c65c-d3dd-445a-9656-31f6f3969b17@charlottesville-community-calendar
 DTSTAMP:20261206T003332Z
 LAST-MODIFIED:20261206T003332Z
@@ -756,20 +143,6 @@ SUMMARY:Step Away and Recharge: A 90-Minute Nature Retreat
 LOCATION:Contemplative Commons | Albemarle County
 CATEGORIES:Special Event
 URL:https://www.csc.virginia.edu/events/step-away-and-recharge
-END:VEVENT
-BEGIN:VEVENT
-UID:c3a2f2fb-e646-404e-906b-5dfff0c00d1b@charlottesville-community-calendar
-DTSTAMP:20261206T003332Z
-LAST-MODIFIED:20261206T003332Z
-SEQUENCE:0
-DTSTART:20261211T200000Z
-DTEND:20261211T210000Z
-STATUS:CONFIRMED
-SUMMARY:Yoga (Friday Rest Fest)
-LOCATION:Contemplative Commons | Albemarle County
-CATEGORIES:Student Activity
-URL:https://www.virginia.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3
- D206909423
 END:VEVENT
 BEGIN:VEVENT
 UID:5293c9a9-2d43-47a0-8e19-61d3fb22b558@charlottesville-community-calendar
@@ -1122,19 +495,6 @@ URL:https://www.visitcharlottesville.org/events/santa-sundays-at-eastwood-f
  ree-santa-visits-2/
 END:VEVENT
 BEGIN:VEVENT
-UID:59ce9b44-894b-43d7-81e7-2a2f450935d5@charlottesville-community-calendar
-DTSTAMP:20261206T003332Z
-LAST-MODIFIED:20261206T003332Z
-SEQUENCE:0
-DTSTART:20261213T190000Z
-DTEND:20261213T200000Z
-STATUS:CONFIRMED
-SUMMARY:Sunday Soundbath
-LOCATION:Contemplative Commons | Albemarle County
-CATEGORIES:Student Activity
-URL:https://csc.virginia.edu/events/soundbath
-END:VEVENT
-BEGIN:VEVENT
 UID:db3eabed-2250-4035-8634-8dfbc189b993@charlottesville-community-calendar
 DTSTAMP:20261205T161443Z
 LAST-MODIFIED:20261205T161443Z
@@ -1429,20 +789,6 @@ URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=211900555
 END:VEVENT
 BEGIN:VEVENT
-UID:9f314487-dbce-4291-9bd3-ede3f56bbbcb@charlottesville-community-calendar
-DTSTAMP:20261206T003332Z
-LAST-MODIFIED:20261206T003332Z
-SEQUENCE:0
-DTSTART:20261218T180000Z
-DTEND:20261218T190000Z
-STATUS:CONFIRMED
-SUMMARY:Sound Bath (Friday Rest Fest)
-LOCATION:Contemplative Commons | Albemarle County
-CATEGORIES:Student Activity
-URL:https://www.virginia.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3
- D206909384
-END:VEVENT
-BEGIN:VEVENT
 UID:9e01aac5-2654-4d78-b397-f059e25556b8@charlottesville-community-calendar
 DTSTAMP:20261205T161443Z
 LAST-MODIFIED:20261205T161443Z
@@ -1469,34 +815,6 @@ LOCATION:Northside Library | Albemarle County
 CATEGORIES:Games & Recreation
 URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=207293801
-END:VEVENT
-BEGIN:VEVENT
-UID:2b75f16a-e5e2-4537-8de6-1d4a4b443d5c@charlottesville-community-calendar
-DTSTAMP:20261206T003332Z
-LAST-MODIFIED:20261206T003332Z
-SEQUENCE:0
-DTSTART:20261218T193000Z
-DTEND:20261218T213000Z
-STATUS:CONFIRMED
-SUMMARY:T'ai Chi & Qi Gong (Friday Rest Fest)
-LOCATION:Contemplative Commons | Albemarle County
-CATEGORIES:Student Activity
-URL:https://www.virginia.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3
- D206909403
-END:VEVENT
-BEGIN:VEVENT
-UID:9814f183-f653-4094-a35d-1dda83982731@charlottesville-community-calendar
-DTSTAMP:20261206T003332Z
-LAST-MODIFIED:20261206T003332Z
-SEQUENCE:0
-DTSTART:20261218T200000Z
-DTEND:20261218T210000Z
-STATUS:CONFIRMED
-SUMMARY:Yoga (Friday Rest Fest)
-LOCATION:Contemplative Commons | Albemarle County
-CATEGORIES:Student Activity
-URL:https://www.virginia.edu/calendar/?trumbaEmbed=view%3Devent%26eventid%3
- D206909424
 END:VEVENT
 BEGIN:VEVENT
 UID:fee1e859-7717-4ff0-aa36-237996d1df88@charlottesville-community-calendar
@@ -3518,5 +2836,61 @@ LOCATION:Northside Library | Albemarle County
 CATEGORIES:Arts & Crafts
 URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=214839023
+END:VEVENT
+BEGIN:VEVENT
+UID:12330aad-1da2-463b-8de5-7df0a76d059c@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270309T153000Z
+DTEND:20270309T163000Z
+STATUS:CONFIRMED
+SUMMARY:English Conversation Circle
+LOCATION:An In-person & Virtual\, Northside Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214838955
+END:VEVENT
+BEGIN:VEVENT
+UID:570ff13b-6000-40b1-b2b7-89a9a46fc61d@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270309T153000Z
+DTEND:20270309T173000Z
+STATUS:CONFIRMED
+SUMMARY:Stitches
+LOCATION:Northside Library | Albemarle County
+CATEGORIES:Arts & Crafts\, Workshops
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214951049
+END:VEVENT
+BEGIN:VEVENT
+UID:d39a9e0a-0fb6-47de-a6a5-a24cc748684b@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270309T210000Z
+DTEND:20270309T220000Z
+STATUS:CONFIRMED
+SUMMARY:Paws to Read with Piper
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Other
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214766095
+END:VEVENT
+BEGIN:VEVENT
+UID:806bde55-b691-4450-87b2-c01d3ccf56b0@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270311T150000Z
+DTEND:20270311T154000Z
+STATUS:CONFIRMED
+SUMMARY:Preschool Family Storytime
+LOCATION:Crozet Library | Albemarle County
+CATEGORIES:Early Literacy
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214417792
 END:VEVENT
 END:VCALENDAR

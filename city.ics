@@ -32,428 +32,6 @@ URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=210677132
 END:VEVENT
 BEGIN:VEVENT
-UID:3bfc4656-da02-4e44-801d-1524f3eec5f3@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-STATUS:CONFIRMED
-SUMMARY:AMERICA’S LARGEST NUTCRACKER TOUR RETURNS — NUTCRACKER! MAGICAL
-  CHRISTMAS BALLET ON SALE NOW
-LOCATION:Paramount Theater | Charlottesville (city)
-CATEGORIES:Active Recreation & Wellness
-URL:https://www.visitcharlottesville.org/events/americas-largest-nutcracker
- -tour-returns-nutcracker-magical-christmas-ballet-on-sale-now/
-END:VEVENT
-BEGIN:VEVENT
-UID:60a78970-e8bb-4aa3-beb8-f45ab11c5cf7@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261208T150000Z
-DTEND:20261208T153000Z
-STATUS:CONFIRMED
-SUMMARY:Fledglings: Preschool Storytime
-LOCATION:Gordon Avenue Library | Charlottesville (city)
-CATEGORIES:Early Literacy
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=210388016
-END:VEVENT
-BEGIN:VEVENT
-UID:2ad35f74-3bbf-4d63-9d5a-edd2bec381e9@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261208T150000Z
-DTEND:20261208T153000Z
-STATUS:CONFIRMED
-SUMMARY:Wiggles & Giggles
-LOCATION:Central Library | Charlottesville (city)
-CATEGORIES:Early Literacy
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=206837922
-END:VEVENT
-BEGIN:VEVENT
-UID:1c044935-7ede-4585-843a-181797f478d7@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261208T150000Z
-DTEND:20261208T230000Z
-STATUS:CONFIRMED
-SUMMARY:Winter Market
-LOCATION:McGuffey Art Center | Charlottesville (city)
-CATEGORIES:Art Galleries & Art Museums
-URL:https://www.mcguffeyartcenter.com/winter-market
-END:VEVENT
-BEGIN:VEVENT
-UID:511a8074-d6e1-4432-ba1a-7531ef22fc35@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261208T160000Z
-DTEND:20261208T163000Z
-STATUS:CONFIRMED
-SUMMARY:Hatchlings: Baby Storytime
-LOCATION:Gordon Avenue Library | Charlottesville (city)
-CATEGORIES:Early Literacy
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=210388022
-END:VEVENT
-BEGIN:VEVENT
-UID:e4e34b8b-587e-4ee8-87fd-ba7363706dc3@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261208T203000Z
-DTEND:20261208T213000Z
-STATUS:CONFIRMED
-SUMMARY:Cozy Club Week
-LOCATION:Central Library | Charlottesville (city)
-CATEGORIES:Book Clubs
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=206838142
-END:VEVENT
-BEGIN:VEVENT
-UID:494908c8-788d-4788-b814-146099b2c69f@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261208T213000Z
-DTEND:20261208T221500Z
-STATUS:CONFIRMED
-SUMMARY:Book Dragons: Where the Mountain Meets the Moon
-LOCATION:Gordon Avenue Library | Charlottesville (city)
-CATEGORIES:Book Clubs
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=204916279
-END:VEVENT
-BEGIN:VEVENT
-UID:f7d054ac-f260-4fcb-a3ad-452700357fe6@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261208T220000Z
-DTEND:20261208T230000Z
-STATUS:CONFIRMED
-SUMMARY:Plot Twisters Teen Book Club
-LOCATION:Central Library | Charlottesville (city)
-CATEGORIES:Book Clubs
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=203511901
-END:VEVENT
-BEGIN:VEVENT
-UID:4970925d-b92b-4234-8eee-257184ee8a16@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261208T223000Z
-DTEND:20261209T000000Z
-STATUS:CONFIRMED
-SUMMARY:Watercolor Ornaments
-LOCATION:The Scrappy Elephant | Charlottesville (city)
-CATEGORIES:Learning Experiences
-URL:https://www.scrappyelephant.com/classes/watercolor-ornaments-1
-END:VEVENT
-BEGIN:VEVENT
-UID:eb000d25-fc6c-4153-9c27-5849f449bcf7@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261209T000000Z
-DTEND:20261209T020000Z
-STATUS:CONFIRMED
-SUMMARY:AMERICA’S LARGEST NUTCRACKER TOUR RETURNS — NUTCRACKER! MAGICAL
-  CHRISTMAS BALLET ON SALE NOW
-LOCATION:Paramount Theatre | Charlottesville (city)
-CATEGORIES:Family Fun
-URL:https://www.visitcharlottesville.org/events/americas-largest-nutcracker
- -tour-returns-nutcracker-magical-christmas-ballet-on-sale-now1/
-END:VEVENT
-BEGIN:VEVENT
-UID:3abd72aa-bb3d-47d9-868e-fefe19c48367@charlottesville-community-calendar
-DTSTAMP:20261205T200341Z
-LAST-MODIFIED:20261205T200341Z
-SEQUENCE:1
-DTSTART:20261209T000000Z
-STATUS:CONFIRMED
-SUMMARY:Talmi Entertainment Presents: NUTCRACKER! Magical Christmas Ballet
-LOCATION:The Paramount Theater | Charlottesville (city)
-CATEGORIES:Live Events
-URL:https://theparamount.net/event/nutcracker-ballet-26/
-END:VEVENT
-BEGIN:VEVENT
-UID:ad7b289f-a40b-43e8-91ac-05f72cd34da4@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261209T150000Z
-DTEND:20261209T153000Z
-STATUS:CONFIRMED
-SUMMARY:Tiny Tales Storytime
-LOCATION:Central Library | Charlottesville (city)
-CATEGORIES:Early Literacy
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=205416417
-END:VEVENT
-BEGIN:VEVENT
-UID:90ee6666-25a5-40b5-895c-56bdcb9535c1@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261209T150000Z
-DTEND:20261209T230000Z
-STATUS:CONFIRMED
-SUMMARY:Winter Market
-LOCATION:McGuffey Art Center | Charlottesville (city)
-CATEGORIES:Art Galleries & Art Museums
-URL:https://www.mcguffeyartcenter.com/winter-market
-END:VEVENT
-BEGIN:VEVENT
-UID:4481215c-64d9-45ff-8e0d-a3c1c1e4d12d@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261209T153000Z
-DTEND:20261209T160000Z
-STATUS:CONFIRMED
-SUMMARY:Toddler Yoga & Movement
-LOCATION:Virginia Discovery Museum | Charlottesville (city)
-CATEGORIES:Family Fun
-URL:https://www.visitcharlottesville.org/events/toddler-yoga-movement/
-END:VEVENT
-BEGIN:VEVENT
-UID:c28afd24-1619-4ee7-bfb5-b1c9ce3bc85a@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261209T203000Z
-DTEND:20261209T213000Z
-STATUS:CONFIRMED
-SUMMARY:Cozy Club Week
-LOCATION:Central Library | Charlottesville (city)
-CATEGORIES:Book Clubs
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=206838143
-END:VEVENT
-BEGIN:VEVENT
-UID:f888490d-bd51-4a10-9874-7836d0b29679@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261209T210000Z
-DTEND:20261209T220000Z
-STATUS:CONFIRMED
-SUMMARY:Paws to Read
-LOCATION:Gordon Avenue Library | Charlottesville (city)
-CATEGORIES:Book Clubs\, Early Literacy
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=214115525
-END:VEVENT
-BEGIN:VEVENT
-UID:b01c8e8b-f753-42fa-980c-f3d01a02958f@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261210T000000Z
-STATUS:CONFIRMED
-SUMMARY:Wednesday Karaoke at Dürty Nelly's Pub
-LOCATION:Dürty Nelly's Pub - Deli | Charlottesville (city)
-CATEGORIES:Other
-URL:https://www.visitcharlottesville.org/events/wednesday-karaoke-at-d%C3%B
- Crty-nellys-pub/
-END:VEVENT
-BEGIN:VEVENT
-UID:b3afa00d-89b7-4f20-91b8-73a9d67c15f5@charlottesville-community-calendar
-DTSTAMP:20261205T200341Z
-LAST-MODIFIED:20261205T200341Z
-SEQUENCE:1
-DTSTART:20261210T003000Z
-STATUS:CONFIRMED
-SUMMARY:Good Shot Judy Presents: A Crooner’s Christmas
-LOCATION:The Paramount Theater | Charlottesville (city)
-CATEGORIES:Live Events
-URL:https://theparamount.net/event/a-crooners-christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:29196d87-1452-4bc8-98a3-0c8f3f021229@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261210T003000Z
-DTEND:20261210T013000Z
-STATUS:CONFIRMED
-SUMMARY:Wednesday Evening Book Group
-LOCATION:An In-person & Virtual\, Gordon Avenue Library | Charlottesville (
- city)
-CATEGORIES:Book Clubs
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=193609072
-END:VEVENT
-BEGIN:VEVENT
-UID:2fb6544a-6e28-4768-9b95-e383049d8b44@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-STATUS:CONFIRMED
-SUMMARY:Vivaldi Immersive Experience at The Looking Glass
-LOCATION:The Looking Glass at IX Art Park | Charlottesville (city)
-CATEGORIES:Art Galleries & Art Museums
-URL:https://www.visitcharlottesville.org/events/vivaldi-immersive-experienc
- e-at-the-looking-glass/
-END:VEVENT
-BEGIN:VEVENT
-UID:e36cb2ed-5d64-4f9d-a21f-f7f76e03dfa6@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261210T150000Z
-DTEND:20261210T230000Z
-STATUS:CONFIRMED
-SUMMARY:Winter Market
-LOCATION:McGuffey Art Center | Charlottesville (city)
-CATEGORIES:Art Galleries & Art Museums
-URL:https://www.mcguffeyartcenter.com/winter-market
-END:VEVENT
-BEGIN:VEVENT
-UID:52027601-49c6-4e34-93a0-d5dec05f3849@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261210T153000Z
-DTEND:20261210T160000Z
-STATUS:CONFIRMED
-SUMMARY:Baby Buds
-LOCATION:Virginia Discovery Museum | Charlottesville (city)
-CATEGORIES:Family Fun
-URL:https://vadm.org/baby-buds
-END:VEVENT
-BEGIN:VEVENT
-UID:3f727d08-774c-45e2-9c39-c4b2408f06d6@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261210T153000Z
-DTEND:20261210T160000Z
-STATUS:CONFIRMED
-SUMMARY:Reading Rumpus
-LOCATION:Gordon Avenue Library | Charlottesville (city)
-CATEGORIES:Early Literacy
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=210388028
-END:VEVENT
-BEGIN:VEVENT
-UID:fc687e2f-d129-4d4d-91f8-7bd20fd980f3@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261210T160000Z
-DTEND:20261210T163000Z
-STATUS:CONFIRMED
-SUMMARY:Stay & Play
-LOCATION:Gordon Avenue Library | Charlottesville (city)
-CATEGORIES:Early Literacy
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=210388035
-END:VEVENT
-BEGIN:VEVENT
-UID:14c573c2-d400-4f89-9808-120c54306541@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261210T203000Z
-DTEND:20261210T213000Z
-STATUS:CONFIRMED
-SUMMARY:Cozy Club Week
-LOCATION:Central Library | Charlottesville (city)
-CATEGORIES:Book Clubs
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=206838144
-END:VEVENT
-BEGIN:VEVENT
-UID:fb9a6402-f39c-4120-a217-5d63b9329990@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261210T203000Z
-DTEND:20261210T213000Z
-STATUS:CONFIRMED
-SUMMARY:Paws to Read
-LOCATION:Gordon Avenue Library | Charlottesville (city)
-CATEGORIES:Book Clubs\, Early Literacy\, Other
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=204733026
-END:VEVENT
-BEGIN:VEVENT
-UID:7abc3645-b9af-4ba0-9e95-c53dff2acc5c@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261210T213000Z
-DTEND:20261210T223000Z
-STATUS:CONFIRMED
-SUMMARY:Spine Crackers
-LOCATION:Central Library | Charlottesville (city)
-CATEGORIES:Book Clubs
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=206194671
-END:VEVENT
-BEGIN:VEVENT
-UID:9b117ce3-b3d7-4aed-b1f6-275f40135d8b@charlottesville-community-calendar
-DTSTAMP:20261205T161443Z
-LAST-MODIFIED:20261205T161443Z
-SEQUENCE:0
-DTSTART:20261210T230000Z
-DTEND:20261211T013000Z
-STATUS:CONFIRMED
-SUMMARY:Dungeons and Dragons
-LOCATION:Central Library | Charlottesville (city)
-CATEGORIES:Games & Recreation
-URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
- nts?eventid=200677118
-END:VEVENT
-BEGIN:VEVENT
-UID:032beccc-9f09-4c0d-83b3-186b4e107f2a@charlottesville-community-calendar
-DTSTAMP:20261205T200341Z
-LAST-MODIFIED:20261205T200341Z
-SEQUENCE:1
-DTSTART:20261211T000000Z
-STATUS:CONFIRMED
-SUMMARY:Paramount On Screen: National Theatre Live in HD—Golden Boy
-LOCATION:The Paramount Theater | Charlottesville (city)
-CATEGORIES:Live Events
-URL:https://theparamount.net/event/nt-live-golden-boy/
-END:VEVENT
-BEGIN:VEVENT
-UID:20ad3aec-3c8b-43f5-a8ca-5c3fb2d53678@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261211T010000Z
-DTEND:20261211T040000Z
-STATUS:CONFIRMED
-SUMMARY:Dexter & The Moonrocks
-LOCATION:The Jefferson Theater | Charlottesville (city)
-CATEGORIES:Live Music & Concerts
-URL:https://www.jeffersontheater.com/events/detail/dexter-the-moonrocks
-END:VEVENT
-BEGIN:VEVENT
-UID:491141f4-7b8d-4efe-8c27-5b228071857b@charlottesville-community-calendar
-DTSTAMP:20261205T201416Z
-LAST-MODIFIED:20261205T201416Z
-SEQUENCE:1
-DTSTART:20261211T010000Z
-DTEND:20261211T040000Z
-STATUS:CONFIRMED
-SUMMARY:WOLPH
-LOCATION:The Southern Café and Music Hall | Charlottesville (city)
-CATEGORIES:Live Music & Concerts
-URL:https://www.visitcharlottesville.org/events/wolph/
-END:VEVENT
-BEGIN:VEVENT
 UID:f1d91f7c-91f8-4d21-9a17-6a2da887ef3e@charlottesville-community-calendar
 DTSTAMP:20261205T201416Z
 LAST-MODIFIED:20261205T201416Z
@@ -2861,5 +2439,76 @@ LOCATION:Gordon Avenue Library | Charlottesville (city)
 CATEGORIES:Games & Recreation
 URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
  nts?eventid=211759904
+END:VEVENT
+BEGIN:VEVENT
+UID:e85ca47d-6dd9-4732-8eb3-06ffa63831a0@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270309T213000Z
+DTEND:20270309T221500Z
+STATUS:CONFIRMED
+SUMMARY:Book Dragons: Lion of Mars
+LOCATION:Gordon Avenue Library | Charlottesville (city)
+CATEGORIES:Book Clubs
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214189424
+END:VEVENT
+BEGIN:VEVENT
+UID:ad103451-8079-4bc1-8123-9f1d1d0ccc26@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270309T220000Z
+DTEND:20270309T230000Z
+STATUS:CONFIRMED
+SUMMARY:Plot Twisters Teen Book Club
+LOCATION:Central Library | Charlottesville (city)
+CATEGORIES:Book Clubs
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=203511904
+END:VEVENT
+BEGIN:VEVENT
+UID:30448aa3-1f5d-4117-b7cf-0b000f25fde4@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270311T003000Z
+DTEND:20270311T013000Z
+STATUS:CONFIRMED
+SUMMARY:Wednesday Evening Book Group
+LOCATION:An In-person & Virtual\, Gordon Avenue Library | Charlottesville (
+ city)
+CATEGORIES:Book Clubs
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214771954
+END:VEVENT
+BEGIN:VEVENT
+UID:a4c9b502-e15e-4fc5-8f92-9919c36f7228@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270311T213000Z
+DTEND:20270311T223000Z
+STATUS:CONFIRMED
+SUMMARY:Spine Crackers
+LOCATION:Central Library | Charlottesville (city)
+CATEGORIES:Book Clubs
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=214912759
+END:VEVENT
+BEGIN:VEVENT
+UID:1dfea001-c0ef-4906-ae1b-0dbd00420d69@charlottesville-community-calendar
+DTSTAMP:20261205T161443Z
+LAST-MODIFIED:20261205T161443Z
+SEQUENCE:0
+DTSTART:20270311T230000Z
+DTEND:20270312T013000Z
+STATUS:CONFIRMED
+SUMMARY:Dungeons and Dragons
+LOCATION:Central Library | Charlottesville (city)
+CATEGORIES:Games & Recreation
+URL:https://www.trumba.com/calendars/jefferson-madison-regional-library-eve
+ nts?eventid=200677121
 END:VEVENT
 END:VCALENDAR
